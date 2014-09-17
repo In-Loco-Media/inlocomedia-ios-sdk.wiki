@@ -4,7 +4,7 @@ Follow the next instructions to integrate the InLocoMedia to AdMob Mediation in 
 
 1. Integration
 ---
-Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the Ubee SDK to your application.
+Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the InLocoMedia SDK to your application.
 
 2. Integrate InLocoMedia Adapters
 ---
