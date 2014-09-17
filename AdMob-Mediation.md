@@ -39,11 +39,15 @@ Add a new custom event in the AdMob Web Interface with these attributes:
 Supported Formats
 ===
 The **InLocoMediaAdapter** supports the following AdMob formats:
-- AdSize.BANNER
+- Standard Banner
+- Large Banner
+- IAB Full-Size Banner
+- IAB Leaderboard
+- Smart Banner
 - InterstitialAd
 
-[inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/1.3/Release+Files/1.3/InLocoMediaAdMobAdapters.zip
-[add_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.3/Documentation/admob_mediation_add-banner-custom-event.png
-[add_interstitial_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.3/Documentation/admob_mediation_add-interstitial-custom-event.png
-[library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.3/Documentation/add_library_files_1.png
-[add_admob_library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.3/Documentation/admob_add_library_files_2.png
+[inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/Latest/InLocoMediaAdMobAdapters.zip
+[add_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-banner-custom-event.png
+[add_interstitial_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-interstitial-custom-event.png
+[library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/add_library_files_1.png
+[add_admob_library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_add_library_files_2.png
