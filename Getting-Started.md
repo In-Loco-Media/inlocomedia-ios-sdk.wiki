@@ -67,7 +67,7 @@ Testing
 
 Advertisement Types
 ===
-Currently, the Ubee library offers 3 types of mobile advertisment:
+Currently, the SDK offers 3 types of mobile advertisment:
 
 1. **[[Display Ads|Display-Ads]]**
 2. **[[Native Ads|Native-Ads]]**
@@ -79,16 +79,16 @@ Currently, the Ubee library offers 3 types of mobile advertisment:
 
 ###Show logs
 - You can enable the verbose mode by the **setLogEnabled:** method in the **UBEOptions**.
-- If enabled, all Ubee API log messages will be written in the Console.
+- If enabled, all SDK log messages will be written in the Console.
 - By default, the verbose mode is disabled.
 
 
 > You can now go back to the [main page] (https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
 
 <Links> 
-[framework]: https://s3.amazonaws.com/mobile-api/IOS/1.2/UbeeAPI.framework.zip
+[framework]: https://s3.amazonaws.com/mobile-api/IOS/1.4/UbeeAPI.framework.zip
 [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
-[create_app]: http://ads.ubee.in/publisher/application/new
+[create_app]: http://accounts.inlocomedia.com/publisher/application/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
-[application_list]: http://ads.ubee.in/publisher#campanhas
-[framework_without_ad_support]: https://s3.amazonaws.com/mobile-api/IOS/1.2/NoAdSupport/UbeeAPI.framework.zip
+[application_list]: http://accounts.inlocomedia.com/publisher#campanhas
+[framework_without_ad_support]: https://s3.amazonaws.com/mobile-api/IOS/1.4/NoAdSupport/UbeeAPI.framework.zip
