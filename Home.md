@@ -15,8 +15,6 @@ Do you use one of the following platforms?
 * **[[Interstitial Ads|Interstitial-Ads]]**: Advertisement that fills the screen, appearing on top of the current content and allows the user to close it.
 * **[[Notification Ads|Notification-Ads]]**: Notification ad that will be triggered when the user enter the targeted area
 
-See the for the tutorial about each advertisement type.
-
 ### Advertisements List
  - **[[Ads Feed|Ads-Feed]]**
 
