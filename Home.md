@@ -4,7 +4,7 @@ Check our [website](http://ads.ubee.in)
 
 ## Ad Mediation
 Do you use one of the following platforms?
-- [AdMob Mediation] (AdMob-Mediation)
+- **[[AdMob Mediation|AdMob-Mediation]]**
 
 ## Getting Started
 * **[[Getting Started|Getting-Started]]**
