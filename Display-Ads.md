@@ -3,22 +3,30 @@ A Display Ad is a view that shows an image only Advertisement. Currently, there 
 
 ## Types
 
-  * **UBEAdTypeDisplayAdBannerSmall**
-  * **UBEAdTypeDisplayAdBannerLarge**
-  * **UBEAdTypeDisplayAdTile**
-  * **UBEAdTypeDisplayAdFullScreen**
+* Small Banner (320 x 250)
+* Small Banner Landscape (480 x 32)
+* Large Banner (320 x 100)
+* Full Banner IAB (468 x 60)
+* Banner Tablet (728 x 90)
+* Fullscreen (320 x 480)
+* Fullscreen Landscape (480 x 320)
+* Fullscreen Tablet (768 x 1024)
+* Fullscreen Tablet Landscape (1024 x 768)
+* Tile (240 x 240)
+* SmartBannerPortrait
+* SmartBannerLandscape
 
-### Small Banner
-![display_ad_banner_small_guideline]
+SmartBanner
+---
+Smart banners will show a full-width banner on any device.
 
-### Large Banner
-![display_ad_banner_large_guideline]
+For the SmartBannerPortrait, the height will be either 50 pixels on iPhone/iPod or 90 pixels on Ipad.
 
-### Tile
-![display_ad_tile_guideline]
+For the SmartBannerLandscape, the height will be either 32 pixels on iPhone/iPod or 90 pixels on Ipad. 
 
-### Fullscreen
-![display_ad_full_screen_guideline]
+When an image ad won't take up the entire allotted space for the banner, we'll center the image and use a textile filler (see image) to fill up the remaining space. 
+
+![smart_banner_example]
 
 ### Quick usage:
 
@@ -27,7 +35,7 @@ A Display Ad is a view that shows an image only Advertisement. Currently, there 
 
 - (void)viewDidLoad
 {
-    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] initWithFrame:CGRectMake(0, 0, 320, 50)];
+    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] init];
     [adView setAdType:UBEAdTypeDisplayAdBannerSmall];
     [adView loadAd];
     [self.view addSubview:adView];
@@ -45,7 +53,7 @@ A Display Ad is a view that shows an image only Advertisement. Currently, there 
 
 - (void)viewDidLoad
 {
-    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] initWithFrame:CGRectMake(0, 0, 320, 50)];
+    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] init];
     [adView setAdType:UBEAdTypeDisplayAdBannerSmall];
     [adView setDelegate:self];
     [adView loadAd];
@@ -87,12 +95,14 @@ For that, you must put a UIView on your storyboard/xib file, set it's custom cla
 Since the AdViewType is an enum, and using numbers to represent each type would be hard to use, we have the AdTypeKey to set the AdType in the Interface Builder.
 
   * UBEAdTypeDisplayAdBannerSmall: adTypeKey = **display_banner_small**
+  * UBEAdTypeDisplayAdBannerSmallLandscape: adTypeKey = **display_banner_small_landscape**
+  * UBEAdTypeDisplayAdBannerTablet: adTypeKey = **display_banner_small_tablet**
+  * UBEAdTypeDisplayAdSmartBannerPortrait: adTypeKey = **display_smart_banner_portrait**
+  * UBEAdTypeDisplayAdSmartBannerLandscape: adTypeKey = **display_smart_banner_landscape**
   * UBEAdTypeDisplayAdBannerLarge: adTypeKey = **display_banner_large**
-  * UBEAdTypeDisplayAdFullScreen: adTypeKey = **display_full_screen**
   * UBEAdTypeDisplayAdTile: adTypeKey = **display_tile**
+  * UBEAdTypeDisplayAdFullBannerIAB: adTypeKey = **display_banner_full_iab**
   
-> Remember to set the UIView size for the expected xib size.
-
 [![Image][display_banner_small_example]][display_banner_small_example]
 
 
@@ -124,11 +134,7 @@ UBEDisplayAdView adView = [...];
 
 [...]
 ```
-
-[display_ad_banner_small_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/display_ad_banner_small_guideline.png
-[display_ad_banner_large_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/display_ad_banner_large_guideline.png
-[display_ad_tile_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/display_ad_tile_guideline.png
-[display_ad_full_screen_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/display_ad_full_screen_guideline.png
+[smart_banner_example]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/smart_banner_example.png
 
 [display_banner_small_example]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/display_ad_with_interface_builder_example.png
 [display_banner_small]: https://s3.amazonaws.com/mobile-api/images/display_banner_small.png "Display Banner Small Example"
