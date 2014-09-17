@@ -1,13 +1,22 @@
+1. Register your APP
+---
 * Create your application [**here**] [create_app] (You will need to have an account to do that)
+
+2. Download the SDK and Dependencies
+---
 * Download the .framework [**here**] [framework]
 
-####Dependencies:
+3. Add the dependencies
+---
+
+* Foundation.framework
 * AdSupport.framework
 * CoreLocation.framework
 * SystemConfiguration.framework
 * UIKit.framework
 
-####Add the framework:
+4. Add the framework:
+---
  - In the project navigator, select the project or group within a project to which you want to add the framework.
  - Choose File > Add Files to “< App_Name >”.
  - Select the framework bundle, and click Add.
@@ -25,7 +34,8 @@
 #import <UbeeAPI/Ubee.h>
 ```
 
-##Initializating
+5. Initializating
+---
 You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [application_list].
 Just add the line below in the **application:didFinishLaunchingWithOptions:** method of the **AppDelegate**.
 
