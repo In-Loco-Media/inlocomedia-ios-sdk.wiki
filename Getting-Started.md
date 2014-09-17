@@ -35,19 +35,15 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
     UBEOptions *options = [[UBEOptions alloc] init];
 
     //Your production key and secret
-    [options setAdsProductionKey:<Your_App_Key>
-                       andSecret:<Your_App_Secret>];
-                       
-    //Your development key and secret
-    [options setAdsDevelopmentKey:<Your_App_Development_Key>
-                        andSecret:<Your_App_Development_Secret>];
+    [options setAdsKey:<Your_App_Key>
+             andSecret:<Your_App_Secret>];
 
-    //Development mode activated, remember to set YES for Production
-    [options setProductionEnvironment:NO];
-    
     //Verbose mode activated, remember to set NO for production
     [options setLogEnabled:YES];
     
+    //Development mode deactivated
+    [options setDevelopmentEnvironment:NO];
+
     [Ubee initWithOptions:options];
     ...
 }
@@ -56,19 +52,17 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
 Testing
 ===
 ###Development Enviroment
-- We use two keys, one for production and one for development.
-- The method **setProductionEnvironment:** in the **UBEOptions** determines which key will be used.
-- If it's on development, we will show only the default advertisements of the system and will registrate neither visualizations nor clicks.
-- Remember to set your application to production before publishing, otherwise no real advertisement will be shown.
+- The method **setDevelopmentEnvironment:** in the **UBEOptions** includes the development flag in every AdRequest that is made. In this state, only demonstration advertisements will be sent.
+- Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
 
 Advertisement Types
 ===
 Currently, the Ubee library offers 3 types of mobile advertisment:
 
-1. [**Display Ads**] [display_ads]
-2. [**Native Ads**] [native_ads]
-3. [**Notification Ads**] [notification_ads]
-4. [**Interstitial Ads**] [interstitial_ads]
+1. **[[Display Ads|Display-Ads]]**
+2. **[[Native Ads|Native-Ads]]**
+3. **[[Notification Ads|Notification-Ads]]**
+4. **[[Interstitial Ads|Interstitial-Ads]]**
 
 ## Examples
 * See the Example Project [**here**] [example_project]
@@ -82,9 +76,6 @@ Currently, the Ubee library offers 3 types of mobile advertisment:
 > You can now go back to the [main page] (https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
 
 <Links> 
-[native_ads]: https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Native-Ads
-[display_ads]: https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Display-Ads
-[notification_ads]: https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Notification-Ads
 [framework]: https://s3.amazonaws.com/mobile-api/IOS/1.2/UbeeAPI.framework.zip
 [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
 [create_app]: http://ads.ubee.in/publisher/application/new
