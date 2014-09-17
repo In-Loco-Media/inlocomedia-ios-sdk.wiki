@@ -2,7 +2,7 @@ Integration to AdMob
 ===
 Follow the next instructions to integrate the InLocoMedia to AdMob Mediation in your project:
 
-1. Integrate Ubee SDK
+1. Integration
 ---
 Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the Ubee SDK to your application.
 
