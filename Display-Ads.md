@@ -1,9 +1,9 @@
 A Display Ad is a view that shows an image only Advertisement. Currently, there are 4 formats of Display Ads, each one with a different dimension.
-> After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
+> After the advertisement is clicked, an url will be opened. For more info about it, read the [[Deeplink|Deeplink]] page
 
 ## Types
 
-* Small Banner (320 x 250)
+* Small Banner (320 x 50)
 * Small Banner Landscape (480 x 32)
 * Large Banner (320 x 100)
 * Full Banner IAB (468 x 60)
