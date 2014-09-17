@@ -91,4 +91,3 @@ Currently, the SDK offers 3 types of mobile advertisment:
 [create_app]: http://accounts.inlocomedia.com/publisher/application/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
-[framework_without_ad_support]: https://s3.amazonaws.com/mobile-api/IOS/1.4/NoAdSupport/UbeeAPI.framework.zip
