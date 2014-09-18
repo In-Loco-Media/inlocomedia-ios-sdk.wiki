@@ -86,7 +86,7 @@ Currently, the SDK offers 3 types of mobile advertisment:
 > You can now go back to the [main page] (https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
 
 <Links> 
-[framework]: https://s3.amazonaws.com/mobile-api/IOS/1.4/UbeeAPI.framework.zip
+[framework]: https://s3.amazonaws.com/mobile-api/IOS/Latest/UbeeAPI.framework.zip
 [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
 [create_app]: http://accounts.inlocomedia.com/publisher/application/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
