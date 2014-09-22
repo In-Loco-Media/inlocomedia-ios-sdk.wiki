@@ -15,6 +15,13 @@
 * SystemConfiguration.framework
 * UIKit.framework
 
+### **IOS 8 Requirements*
+Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update, it's necessary to add one or both of the following keys to your Info.plist file:
+* **NSLocationWhenInUseUsageDescription**
+* **NSLocationAlwaysUsageDescription**
+
+> The value for the key is the message that will pop up on your user screen when asking them to allow the app to use Location. For more info, check the Apple CoreLocation [documentation][CoreLocationDocumentation] page.
+
 4. Add the framework:
 ---
  - In the project navigator, select the project or group within a project to which you want to add the framework.
@@ -91,3 +98,4 @@ Currently, the SDK offers 3 types of mobile advertisment:
 [create_app]: http://accounts.inlocomedia.com/publisher/application/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
+[CoreLocationDocumentation]: https://developer.apple.com/library/ios/documentation/CoreLocation/Reference/CLLocationManager_Class/index.html#//apple_ref/occ/instm/CLLocationManager/requestWhenInUseAuthorization
