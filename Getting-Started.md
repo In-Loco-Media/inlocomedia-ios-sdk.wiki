@@ -15,7 +15,7 @@
 * SystemConfiguration.framework
 * UIKit.framework
 
-### **IOS 8 Requirements*
+### **IOS 8 Requirements**
 Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update, it's necessary to add one or both of the following keys to your Info.plist file:
 * **NSLocationWhenInUseUsageDescription**
 * **NSLocationAlwaysUsageDescription**
