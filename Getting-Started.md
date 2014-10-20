@@ -82,7 +82,7 @@ Currently, the SDK offers 3 types of mobile advertisment:
 4. **[[Interstitial Ads|Interstitial-Ads]]**
 
 ## Examples
-* See the Example Project [**here**] [example_project]
+* See the Example Project (It's already included on this repository)
 
 ###Show logs
 - You can enable the verbose mode by the **setLogEnabled:** method in the **UBEOptions**.
