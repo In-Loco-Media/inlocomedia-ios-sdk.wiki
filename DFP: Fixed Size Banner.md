@@ -43,7 +43,7 @@ In the *Line Item* page:
 * Click on **Add creatives**.
 * Click on **SDK mediation**.
 * Insert the follow attributes:
-    * Name: **[*To your choice*]**
+    * Name: **[*Free to choose*]**
     * Target ad unit size: **[*Same size specified in the Ad Unit*]**
     * Ad Network:   
         * Select network: **Custom Event** 
