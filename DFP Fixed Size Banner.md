@@ -1,6 +1,6 @@
 Configuring DFP to Fixed-Size Banner
 ===
-Firstly access the [DFP interface web][dfp_site] to configure DFP Mediation.
+Firstly access the [DFP interface web][dfp_site] and follow the steps to configure the DFP Mediation.
 
 1. Configure Ad Unit
 ---
