@@ -51,7 +51,13 @@ In the *New line item* page, insert the following attributes and *Save*:
 ---
 - Open **InLocoMediaOrder** > **InLocoMedia-iOS-Banner** (line item).
 - Click **Add creatives**.
+
+    ![add_creative1]
+
 - In **Mobile App** tab, click **SDK mediation**.
+
+    ![add_creative2]
+
 - Insert the follow attributes:
     * Name: *[Free to choose]*
     * Target ad unit size: *[Same size specified in the Ad Unit]*
@@ -59,18 +65,21 @@ In the *New line item* page, insert the following attributes and *Save*:
         * Select network: **Custom Event** 
         * Label: **InLocoMedia**
         * Class name: **UBEGADBannerAdapter**
-- Click **Save**.
 
-![add_creative]
+    ![add_creative3]
+
+- Click **Save**.
 
 5. Conclusion
 ---
-Now, wait a few minutes to request a new ad with the DFP SDK. 
+Now, approve the newly created *Line Item* and the *InLocoMediaOrder* status may change to *Ready*.
 
-The newly configured Ad Unit soon will be ready to mediate the InLocoMedia.
+The newly configured *Ad Unit* soon will be enable to mediate the InLocoMedia.
 
 [dfp_site]: http://www.google.com/dfp
 [dfp_adunit]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-adunit.png
 [add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-order.png
 [add_lineitem]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-lineitem.png
-[add_creative]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative.png
+[add_creative1]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative1.png
+[add_creative2]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative2.png
+[add_creative3]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative3.png
