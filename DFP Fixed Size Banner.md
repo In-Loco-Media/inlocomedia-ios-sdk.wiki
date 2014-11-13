@@ -22,7 +22,7 @@ Otherwise:
 
 3. Add Line Item
 ---
-In the *New line item* page, insert the follow attributes and *Save*:
+In the *New line item* page, insert the following attributes and *Save*:
 - Name: **InLocoMedia-iOS-Banner**
 - Size: *[Same size specified in the Ad Unit]*
 - Settings:
