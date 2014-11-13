@@ -1,13 +1,13 @@
 Configuring DFP to Fixed-Size Banner
 ===
-Firstly access the [DFP interface web][dfp_site].
+Firstly access the [DFP interface web][dfp_site] to configure DFP Mediation.
 
 1. Configure Ad Unit
 ---
 - Click on **Inventory** tab;
 - Select or create an *ad unit* which you will extend with InLocoMedia.
 
-> Make sure specify a fixed size supported by the InLocoMedia.
+> Make sure that the fixed size setted in Ad Unit is supported by the InLocoMedia.
 
 2. Adding Order
 ---
@@ -20,11 +20,9 @@ Otherwise:
 
     ![add_order]
 
-> For more info, access the [DFP documentation](https://support.google.com/dfp_sb/answer/82235).
-
 3. Add Line Item
 ---
-In the *New line item* page, insert the follow attributes:
+In the *New line item* page, insert the follow attributes and *Save*:
 - Name: **InLocoMedia-iOS-Banner**
 - Size: *[Same size specified in the Ad Unit]*
 - Settings:
@@ -41,8 +39,8 @@ In the *New line item* page, insert the follow attributes:
 4. Add Creative
 ---
 In the *Line Item* page:
-- Click on **Add creatives**.
-- Click on **SDK mediation**.
+- Click **Add creatives**.
+- Click **SDK mediation**.
 - Insert the follow attributes:
     * Name: *[Free to choose]*
     * Target ad unit size: *[Same size specified in the Ad Unit]*
@@ -50,10 +48,17 @@ In the *Line Item* page:
         * Select network: **Custom Event** 
         * Label: **InLocoMedia**
         * Class name: **UBEGADBannerAdapter**
-
+- Click **Save**.
 
 ![add_creative]
 
+5. Conclusion
+---
+Now, wait a few minutes to request a new ad with the DFP SDK. 
+
+The newly configured Ad Unit soon will be ready to mediate the InLocoMedia.
+
+[dfp_site]: http://www.google.com/dfp
 [add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-order.png
 [add_lineitem]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-lineitem.png
 [add_creative]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative.png
