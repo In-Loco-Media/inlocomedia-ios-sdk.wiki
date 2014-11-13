@@ -20,7 +20,7 @@ The integration is simple:
 
 3. Configuring the DFP
 ---
-To enable mediation of InLocoMedia, you must access the [DFP interface web][dfp_site] and follow the instructions according of the ad type:
+Select the intended ad type and follow the next instructions:
 - [**Fixed-Size Banner**](DFP-Fixed-Size-Banner)
 - [**Smart Banner**](DFP-SmartBanner)
 - [**Interstitial**](DFP-Interstitial)
