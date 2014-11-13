@@ -70,11 +70,13 @@ In the *New line item* page, insert the following attributes and *Save*:
 
 - Click **Save**.
 
-5. Conclusion
+5. Approving
 ---
-Now, approve the newly created *Line Item* and the *InLocoMediaOrder* status may change to *Ready*.
+Approve the newly created *Line Item*.
 
-The newly configured *Ad Unit* soon will be enable to mediate the InLocoMedia.
+![approve_lineitem]
+
+The *Order* status may change to *Ready* and the *Ad Unit* will soon be enabled to mediate the InLocoMedia.
 
 [dfp_site]: http://www.google.com/dfp
 [dfp_adunit]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-adunit.png
@@ -83,3 +85,4 @@ The newly configured *Ad Unit* soon will be enable to mediate the InLocoMedia.
 [add_creative1]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative1.png
 [add_creative2]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative2.png
 [add_creative3]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative3.png
+[approve_lineitem]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-approve-lineitem.png
