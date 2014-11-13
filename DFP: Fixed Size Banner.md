@@ -1,13 +1,15 @@
 Configuring DFP to Fixed-Size Banner
 ===
 
-### 1. Configure Ad Unit
+1. Configure Ad Unit
+---
 * Click on **Inventory** tab;
 * Select or create an *ad unit* which you will extend with InLocoMedia.
 
 > Make sure specify a fixed size supported by the InLocoMedia.
 
-### 2. Adding Order
+2. Adding Order
+---
 If you have already registered an *InLocoMediaOrder*, open the Order details page and skip to next step.
 
 Otherwise:
@@ -19,7 +21,8 @@ Otherwise:
 
 > For more info, access the [DFP documentation](https://support.google.com/dfp_sb/answer/82235).
 
-### 3. Add Line Item
+3. Add Line Item
+---
 In the *New line item* page, insert the follow attributes:
 * Name: **InLocoMedia-iOS-Banner**
 * Size: **[*Same size specified in the Ad Unit*]**
@@ -34,7 +37,8 @@ In the *New line item* page, insert the follow attributes:
 
 ![add_lineitem]
 
-### 4. Add Creative
+4. Add Creative
+---
 In the *Line Item* page:
 * Click on **Add creatives**.
 * Click on **SDK mediation**.
