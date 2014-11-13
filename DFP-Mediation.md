@@ -21,9 +21,9 @@ The integration is simple:
 3. Configuring the DFP
 ---
 To enable mediation of InLocoMedia, you must access the [DFP interface web][dfp_site] and follow the instructions according of the ad type:
-- [**Fixed-Size Banner**](DFP:-Fixed-Size-Banner)
-- **Smart Banner**
-- **Interstitial**
+- [**Fixed-Size Banner**](DFP-Fixed-Size-Banner)
+- [**Smart Banner**](DFP-SmartBanner)
+- [**Interstitial**](DFP-Interstitial)
 
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/Latest/InLocoMediaAdMobAdapters.zip
 [add_interstitial_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-interstitial-custom-event.png
