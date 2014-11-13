@@ -1,5 +1,6 @@
 Configuring DFP to Fixed-Size Banner
 ===
+Firstly access the [DFP interface web][dfp_site].
 
 1. Configure Ad Unit
 ---
