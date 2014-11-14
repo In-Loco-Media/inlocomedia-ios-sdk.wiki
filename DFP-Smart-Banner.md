@@ -5,7 +5,7 @@ Firstly access the [DFP interface web][dfp_site] and follow the bellow steps to 
 1. Configure Ad Unit
 ---
 - Click on **Inventory** tab;
-- Make sure the size of the intended *Ad Unit* is **Smart Banner**.
+- Make sure the size of the *Ad Unit* is **Smart Banner**.
 
 ![dfp_adunit]
 
