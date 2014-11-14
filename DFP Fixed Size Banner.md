@@ -1,6 +1,6 @@
 Configuring DFP to Fixed-Size Banner
 ===
-Firstly access the [DFP interface web][dfp_site] and follow the next steps to configure the DFP Mediation:
+Firstly access the [DFP interface web][dfp_site] and follow the bellow steps to configure the DFP Mediation:
 
 1. Configure Ad Unit
 ---
@@ -59,7 +59,7 @@ In the *New line item* page, insert the following attributes and *Save*:
     ![add_creative2]
 
 - Insert the follow attributes:
-    * Name: *[Free to choose]*
+    * Name: **InLocoMedia-iOS-Banner[size]**
     * Target ad unit size: *[Same size specified in the Ad Unit]*
     * Ad Network:   
         * Select network: **Custom Event** 
