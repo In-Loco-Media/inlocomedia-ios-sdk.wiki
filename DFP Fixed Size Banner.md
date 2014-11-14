@@ -5,7 +5,7 @@ Firstly access the [DFP interface web][dfp_site] and follow the next steps to co
 1. Configure Ad Unit
 ---
 - Click on **Inventory** tab;
-- Make sure the *Ad Size* of the mobile Ad Unit is supported by the InLocoMedia.
+- Make sure the size specified in the *Ad Unit* is included on the [InLocoMedia Types](../Display-Ads#types).
 
 ![dfp_adunit]
 
