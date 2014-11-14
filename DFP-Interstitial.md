@@ -5,7 +5,7 @@ Firstly access the [DFP interface web][dfp_site] and follow the bellow steps to 
 1. Configure Ad Unit
 ---
 - Click on **Inventory** tab;
-- Make sure the size specified in the *Ad Unit* is included on the [InLocoMedia Types](../Display-Ads#types).
+- Make sure the sizes of the *Ad Unit* are **320x480, 480x320, 768x1024, 1024x768**.
 
 ![dfp_adunit]
 
@@ -35,7 +35,7 @@ Otherwise:
 ---
 In the *New line item* page, insert the following attributes and *Save*:
 - Name: **InLocoMedia-iOS-Interstitial**
-- Size: **320x480, 480x320, 768x1024, 1024x768**
+- Inventory sizes: **320x480, 480x320, 768x1024, 1024x768**
 - Settings:
     * Type: **Network**
     * Start time: **Immediately**
@@ -43,7 +43,7 @@ In the *New line item* page, insert the following attributes and *Save*:
     * Goal: **100**
     * Rate: *[Contact us to get the current eCPM]*
 - Add targeting:
-    * Inventory: ***Select the Ad Unit***.
+    * Inventory: **[*Include the Ad Units*]**.
 
 ![add_lineitem]
 
