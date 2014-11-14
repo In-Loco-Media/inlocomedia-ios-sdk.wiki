@@ -22,7 +22,7 @@ The integration is simple:
 ---
 Select the intended ad type and follow the next instructions:
 - [**Fixed-Size Banner**](DFP-Fixed-Size-Banner)
-- [**Smart Banner**](DFP-SmartBanner)
+- [**Smart Banner**](DFP-Smart-Banner)
 - [**Interstitial**](DFP-Interstitial)
 
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/Latest/InLocoMediaAdMobAdapters.zip
