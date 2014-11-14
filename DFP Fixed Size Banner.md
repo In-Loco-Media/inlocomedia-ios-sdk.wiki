@@ -5,7 +5,7 @@ Firstly access the [DFP interface web][dfp_site] and follow the bellow steps to 
 1. Configure Ad Unit
 ---
 - Click on **Inventory** tab;
-- Make sure the size specified in the *Ad Unit* is included on the [InLocoMedia Types](../Display-Ads#types).
+- Make sure the size specified in the *Ad Unit* is included on the [InLocoMedia Types](Display-Ads#types).
 
 ![dfp_adunit]
 
