@@ -43,7 +43,7 @@ In the *New line item* page, insert the following attributes and *Save*:
     * Goal: **100**
     * Rate: *[Contact us to get the current eCPM]*
 - Add targeting:
-    * Inventory: ***Select the Ad Unit***.
+    * Inventory: **[*Include the Ad Units*]**.
 
 ![add_lineitem]
 
