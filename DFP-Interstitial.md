@@ -70,6 +70,16 @@ In the *New line item* page, insert the following attributes and *Save*:
 
 - Click **Save**.
 
+We just added a *Criative* for one of the sizes of Interstitial, now we need override this *Creative* to support the remain sizes:
+
+- In *Creative* screen, click on **Settings** tab.
+- Enable the **Size overrides** checkbox.
+- Fill the *Sizes overrides*: **320x480, 480x320, 768x1024, 1024x768**.
+
+  ![add_creative4]
+
+- Click **Save**.
+
 5. Conclusion
 ---
 Make sure the *Order* and *Line items* statuses are *Ready*.
@@ -85,4 +95,5 @@ If all is ok, the *Ad Unit* will soon be enabled to mediate the InLocoMedia.
 [add_creative1]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative1.png
 [add_creative2]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative2.png
 [add_creative3]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative3.png
+[add_creative4]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative4.png
 [check_ready]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-check-ready.png
