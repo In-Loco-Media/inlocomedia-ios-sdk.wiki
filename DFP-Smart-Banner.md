@@ -1,0 +1,88 @@
+Configuring DFP to Smart Banner
+===
+Firstly access the [DFP interface web][dfp_site] and follow the bellow steps to configure the DFP Mediation:
+
+1. Configure Ad Unit
+---
+- Click on **Inventory** tab;
+- Make sure the size of the intended *Ad Unit* is **Smart Banner**.
+
+![dfp_adunit]
+
+> If you don't have an Ad Unit, click on **New ad unit** to create it.
+
+2. Configure Order
+---
+- Click on **Orders** tab;
+
+If you have already registered an *InLocoMediaOrder*:
+- Enter in the Order details page.
+- Click **New line item**.
+- Skip to next step.
+
+Otherwise:
+- Click on **New order** button.
+- Insert the attributes:
+    - Name: **InLocoMediaOrder**
+    - Advertiser: *Ad a new company*
+        - Type: **Ad network**
+        - Name: **InLocoMedia**
+    - Trafficker: *[Someone who responsible for tracking the performance of this order]*
+
+    ![add_order]
+
+3. Add Line Item
+---
+In the *New line item* page, insert the following attributes and *Save*:
+- Name: **InLocoMedia-iOS-SmartBanner**
+- Inventory sizes: **320x50, 480x32, 768x90, 1280x90**.
+- Settings:
+    * Type: **Network**
+    * Start time: **Immediately**
+    * End time: **Unlimited**
+    * Goal: **100**
+    * Rate: *[Contact us to get the current eCPM]*
+- Add targeting:
+    * Inventory: ***Select the Ad Unit***.
+
+![add_lineitem]
+
+4. Add Creative
+---
+- Open **InLocoMediaOrder** > **InLocoMedia-iOS-SmartBanner** (line item).
+- Click **Add creatives**.
+
+    ![add_creative1]
+
+- In **Mobile App** tab, click **SDK mediation**.
+
+    ![add_creative2]
+
+- Insert the follow attributes:
+    * Name: *InLocoMedia-iOS-SmartBanner*
+    * Target ad unit size: **320x50**
+    * Ad Network:   
+        * Select network: **Custom Event** 
+        * Label: **InLocoMedia**
+        * Class name: **UBEGADBannerAdapter**
+
+    ![add_creative3]
+
+- Click **Save**.
+
+5. Conclusion
+---
+Make sure the *Order* and *Line items* statuses are *Ready*.
+
+![check_ready]
+
+If all is ok, the *Ad Unit* will soon be enabled to mediate the InLocoMedia.
+
+[dfp_site]: http://www.google.com/dfp
+[dfp_adunit]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-adunit.png
+[add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-order.png
+[add_lineitem]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-lineitem.png
+[add_creative1]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative1.png
+[add_creative2]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative2.png
+[add_creative3]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative3.png
+[check_ready]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-check-ready.png
