@@ -3,8 +3,11 @@ Currently delivers context based advertisement, accordingly with the user curren
 Check our [website](http://ads.ubee.in)
 
 ## Ad Mediation
-Do you use one of the following platforms?
-- **[[AdMob Mediation|AdMob-Mediation]]**
+Do you use one of these platforms?
+
+|           AdMob           |           DFP         |
+|---------------------------|-----------------------|
+|[![AdMob]](AdMob-Mediation)|[![DFP]](DFP-Mediation)|
 
 ## Getting Started
 * **[[Getting Started|Getting-Started]]**
@@ -23,3 +26,7 @@ We utilize some features when choosing which advertisement to send. In this sect
 
 - **[[Location|Targeting#location]]**
 - **[[User Profile|Targeting#user-profile]]**
+
+
+[AdMob]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/admob_logo.png
+[DFP]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp_logo.jpg
