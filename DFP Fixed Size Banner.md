@@ -74,15 +74,15 @@ In the *New line item* page, insert the following attributes and *Save*:
 ---
 Make sure the *Order* and *Line items* statuses are *Ready*.
 
-![check_ready]
+![conclusion]
 
 If all is ok, the *Ad Unit* will soon be enabled to mediate the InLocoMedia.
 
 [dfp_site]: http://www.google.com/dfp
-[dfp_adunit]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-adunit.png
-[add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-order.png
-[add_lineitem]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-lineitem.png
-[add_creative1]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative1.png
-[add_creative2]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative2.png
-[add_creative3]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-add-creative3.png
-[check_ready]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp-check-ready.png
+[dfp_adunit]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/dfp-adunit.png
+[add_order]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/dfp-add-order.png
+[add_lineitem]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/fixedsize/dfp-add-line.png
+[add_creative1]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/dfp-add-creative1.png
+[add_creative2]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/dfp-add-creative2.png
+[add_creative3]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/fixedsize/dfp-add-creative3.png
+[conclusion]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/dfp-add-conclusion.png
