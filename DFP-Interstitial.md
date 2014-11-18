@@ -1,6 +1,6 @@
 Configuring DFP to Interstitial
 ===
-Firstly access the [DFP interface web][dfp_site] and follow the bellow steps to configure the DFP Mediation:
+Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP interface web</a> and follow the bellow steps to configure the DFP Mediation:
 
 1. Configure Ad Unit
 ---
@@ -88,7 +88,6 @@ Make sure the *Order* and *Line items* statuses are *Ready*.
 
 If all is ok, the *Ad Unit* will soon be enabled to mediate the InLocoMedia.
 
-[dfp_site]: http://www.google.com/dfp
 [dfp_adunit]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/dfp-adunit.png
 [add_order]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/dfp-add-order.png
 [add_lineitem]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/dfp/interstitial/dfp-add-line.png
