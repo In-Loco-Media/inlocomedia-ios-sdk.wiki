@@ -20,18 +20,16 @@ The integration is simple:
 
 3. Add an AdMob Custom Event
 ---
-- Click [here] [custom_event_guide] for the steps to create the custom event
-
 ## Banner
 
-Add a new custom event in the AdMob Web Interface with these attributes:
+Add a new [custom event] [custom_event_guide] in the AdMob Web Interface with these attributes:
 - Class Name: **UBEGADBannerAdapter** 
 - Label: **InLocoMedia**
 
 ![add_custom_event]
 
 ## Interstitial
-Add a new custom event in the AdMob Web Interface with these attributes:
+Add a new [custom event] [custom_event_guide] in the AdMob Web Interface with these attributes:
 - Class Name: **UBEGADInterstitialAdapter** 
 - Label: **InLocoMedia**
 
