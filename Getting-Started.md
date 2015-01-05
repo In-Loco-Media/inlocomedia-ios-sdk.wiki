@@ -32,6 +32,7 @@ Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update,
 
 ####Linking the framework:
  - Select your application project to go to the project editor.
+ - Select the tab 'All'.
  - Select the *Build Settings* tab and find the "*Other Linker Flags*" build setting.
  - Add the flag -ObjC to this build setting’s value if it is not already present.
 ![linking framework] [link_framework_tutorial_image]
