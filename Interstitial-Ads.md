@@ -6,7 +6,7 @@ A InterstitialAd is an advertisement that will fill the screen with it's content
 ```objective-c 
 #import <UbeeAPI/Ubee.h>
 
-@interface ViewController () <UBEAdViewDelegate> 
+@interface ViewController () <UBEInterstitialAdDelegate> 
 @end
 
 @implementation ViewController
