@@ -1,4 +1,4 @@
-## Ubee Ads
+## InLocoMedia Ads
 Currently delivers context based advertisement, accordingly with the user current position. 
 Check our [website](http://ads.ubee.in)
 
