@@ -1,32 +1,40 @@
+Requirements:
+---
+* Xcode 5.1 or higher
+
+* AdSupport Framework
+* CoreLocation Framework
+* Foundation Framework
+* SystemConfiguration Framework
+* UIKit Framework
+* CoreTelephony Framework
+
+
+
 1. Register your APP
 ---
 * Create your application [**here**] [create_app] (You will need to have an account to do that)
 
-2. Download the SDK and Dependencies
+2. Adding the SDK to your project
+===
+
+2a. Using CocoaPods
+---
+> CocoaPods manages library dependencies for your Xcode projects and is the recommended approach for deploying the InLocoMedia Android SDK. If you do not know about it, check the [installation guide][cocoapods].
+
+```cocoapods
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '6.0'
+
+pod 'InLocoMedia-Ads-SDK', '~> 1.5.0'
+```
+
+2b. Using the SDK download
 ---
 * Download the .framework [**here**] [framework]
-
-3. Add the dependencies
----
-
-* Foundation.framework
-* AdSupport.framework
-* CoreLocation.framework
-* SystemConfiguration.framework
-* UIKit.framework
-
-### **IOS 8 Requirements**
-Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update, it's necessary to add one or both of the following keys to your Info.plist file:
-* **NSLocationWhenInUseUsageDescription**
-* **NSLocationAlwaysUsageDescription**
-
-> The value for the key is the message that will pop up on your user screen when asking them to allow the app to use Location. For more info, check the Apple CoreLocation [documentation][CoreLocationDocumentation] page.
-
-4. Add the framework:
----
- - In the project navigator, select the project or group within a project to which you want to add the framework.
- - Choose File > Add Files to “< App_Name >”.
- - Select the framework bundle, and click Add.
+* In the project navigator, select the project or group within a project to which you want to add the framework.
+* Choose File > Add Files to “< App_Name >”.
+* Select the framework bundle, and click Add.
  
  > Tip: You can also add a framework to a project by dragging the framework bundle from a Finder window into the project in the project navigator.
 
@@ -41,6 +49,14 @@ Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update,
 ```objective-c
 #import <UbeeAPI/Ubee.h>
 ```
+
+4. Enabling Location on your APP
+
+Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update, it's necessary to add one or both of the following keys to your Info.plist file:
+* **NSLocationWhenInUseUsageDescription**
+* **NSLocationAlwaysUsageDescription**
+
+> The value for the key is the message that will pop up on your user screen when asking them to allow the app to use Location. For more info, check the Apple CoreLocation [documentation][CoreLocationDocumentation] page.
 
 5. Initializating
 ---
@@ -100,3 +116,4 @@ Currently, the SDK offers 3 types of mobile advertisment:
 [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
 [CoreLocationDocumentation]: https://developer.apple.com/library/ios/documentation/CoreLocation/Reference/CLLocationManager_Class/index.html#//apple_ref/occ/instm/CLLocationManager/requestWhenInUseAuthorization
+[cocoapods]: http://guides.cocoapods.org/using/getting-started.html
