@@ -104,9 +104,9 @@ Displaying Ads
 Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the ad types bellow:
 
 1. **[[Display Ads|Display-Ads]]**
-2. **[[Native Ads|Native-Ads]]**
-3. **[[Notification Ads|Notification-Ads]]**
-4. **[[Interstitial Ads|Interstitial-Ads]]**
+2. **[[Interstitial Ads|Interstitial-Ads]]**
+3. **[[Native Ads|Native-Ads]]**
+4. **[[Notification Ads|Notification-Ads]]**
 
 ## Examples
 * See the Example Project (It's already included on this repository, it's at samples/Inlocomedia-Ads-Sample/)
