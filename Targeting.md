@@ -6,17 +6,17 @@ When a AdView or a InterstitialAd is being loaded, you can pass an AdRequest to 
 To save a new request, all you need to do is follow the lines bellow:
 
 ```objective-c
-    UBEAdRequest *adRequest = [[UBEAdRequest alloc] init];
-    [adRequest saveAsDefaultAdRequest];
+UBEAdRequest *adRequest = [[UBEAdRequest alloc] init];
+[adRequest saveAsDefaultAdRequest];
 ```
 
 And to reset the saved request, just use the piece of code bellow
 ```objetive-c
-    [UBEAdRequest resetDefaultAdRequest]
+[UBEAdRequest resetDefaultAdRequest]
 ```
 
 
-UserProfile
+User Profile
 ---
 
 The API uses the user profile for optimizing the advertisement target. 
@@ -25,10 +25,10 @@ We estimate most of the data but if you wish to set some information, you just n
 You can set both the age and the gender for the AdRequest target.
 
 ```objective-c
-    UBEAdRequest *adRequest = [[UBEAdRequest alloc] init];
-    UBEUserProfile *profile = [[UBEUserProfile alloc] initWithAge:<Age> andGender:<UBEGenderMale | UBEGenderFemale | UBEGenderUndefined>];
-    [adRequest setUserProfile:userProfile];
-    [adRequest saveAsDefaultAdRequest];
+UBEAdRequest *adRequest = [[UBEAdRequest alloc] init];
+UBEUserProfile *profile = [[UBEUserProfile alloc] initWithAge:<Age> andGender:<UBEGenderMale | UBEGenderFemale | UBEGenderUndefined>];
+[adRequest setUserProfile:userProfile];
+[adRequest saveAsDefaultAdRequest];
 ```
 
 
