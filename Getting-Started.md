@@ -1,7 +1,10 @@
 Requirements:
----
+===
 * Xcode 5.1 or higher
+* Deployment target of 6.0 or higher
 
+Frameworks:
+---
 * AdSupport Framework
 * CoreLocation Framework
 * Foundation Framework
@@ -10,9 +13,8 @@ Requirements:
 * CoreTelephony Framework
 
 
-
 1. Register your APP
----
+===
 * Create your application [**here**] [create_app] (You will need to have an account to do that)
 
 2. Adding the SDK to your project
@@ -50,7 +52,8 @@ pod 'InLocoMedia-Ads-SDK', '~> 1.5.0'
 #import <UbeeAPI/Ubee.h>
 ```
 
-4. Enabling Location on your APP
+3. Enabling Location on your APP
+===
 
 Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update, it's necessary to add one or both of the following keys to your Info.plist file:
 * **NSLocationWhenInUseUsageDescription**
@@ -58,12 +61,14 @@ Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update,
 
 > The value for the key is the message that will pop up on your user screen when asking them to allow the app to use Location. For more info, check the Apple CoreLocation [documentation][CoreLocationDocumentation] page.
 
-5. Initializating
----
+4. Initializating
+===
 You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [application_list].
 Just add the line below in the **application:didFinishLaunchingWithOptions:** method of the **AppDelegate**.
 
 ```objective-c
+#import <UbeeAPI/Ubee.h>
+
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
     UBEOptions *options = [[UBEOptions alloc] init];
@@ -86,12 +91,17 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
 Testing
 ===
 ###Development Enviroment
-- The method **setDevelopmentEnvironment:** in the **UBEOptions** includes the development flag in every AdRequest that is made. In this state, only demonstration advertisements will be sent.
-- Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
+- The method **setDevelopmentEnvironment:** in the **UBEOptions** includes the development flag in every 
+AdRequest that is made. In this state, only demonstration advertisements will be sent.
+```objective-c
+[options setDevelopmentEnvironment:YES]; //Development mode enabled
+```
+> Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
 
-Advertisement Types
+
+Displaying Ads
 ===
-Currently, the SDK offers 3 types of mobile advertisment:
+Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the ad types bellow:
 
 1. **[[Display Ads|Display-Ads]]**
 2. **[[Native Ads|Native-Ads]]**
@@ -99,15 +109,15 @@ Currently, the SDK offers 3 types of mobile advertisment:
 4. **[[Interstitial Ads|Interstitial-Ads]]**
 
 ## Examples
-* See the Example Project (It's already included on this repository, it's named Ubee Ads Example IOS)
+* See the Example Project (It's already included on this repository, it's at samples/Inlocomedia-Ads-Sample/)
 
 ###Show logs
 - You can enable the verbose mode by the **setLogEnabled:** method in the **UBEOptions**.
 - If enabled, all SDK log messages will be written in the Console.
 - By default, the verbose mode is disabled.
 
-
 > You can now go back to the [main page] (https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
+
 
 <Links> 
 [framework]: https://s3.amazonaws.com/mobile-api/IOS/Latest/UbeeAPI.framework.zip
