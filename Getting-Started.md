@@ -47,11 +47,6 @@ pod 'InLocoMedia-Ads-SDK', '~> 1.5.0'
  - Add the flag -ObjC to this build setting’s value if it is not already present.
 ![linking framework] [link_framework_tutorial_image]
 
-####Importing the framework:
-```objective-c
-#import <UbeeAPI/Ubee.h>
-```
-
 3. Enabling Location on your APP
 ===
 
@@ -108,10 +103,12 @@ Once you've completed the above steps, you can start displaying ads in your appl
 3. **[[Native Ads|Native-Ads]]**
 4. **[[Notification Ads|Notification-Ads]]**
 
-## Examples
+Samples
+===
 * See the Example Project (It's already included on this repository, it's at samples/Inlocomedia-Ads-Sample/)
 
-###Show logs
+Show logs
+===
 - You can enable the verbose mode by the **setLogEnabled:** method in the **UBEOptions**.
 - If enabled, all SDK log messages will be written in the Console.
 - By default, the verbose mode is disabled.
