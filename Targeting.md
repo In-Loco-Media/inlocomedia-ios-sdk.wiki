@@ -3,7 +3,7 @@ AdRequest
 
 When a AdView or a InterstitialAd is being loaded, you can pass an AdRequest to include additional parameters. You can save the AdRequest, and it will be used in all requests your app execute.
 
-To save a new profile, all you need to do is follow the lines bellow:
+To save a new request, all you need to do is follow the lines bellow:
 
 ```objective-c
     UBEAdRequest *adRequest = [[UBEAdRequest alloc] init];
