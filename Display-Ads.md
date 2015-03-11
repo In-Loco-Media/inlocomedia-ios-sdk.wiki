@@ -35,8 +35,7 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
 
 - (void)viewDidLoad
 {
-    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] init];
-    [adView setAdType:UBEAdTypeDisplayAdBannerSmall];
+    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] initWithAdType:UBEAdTypeDisplayAdBannerSmall];
     [adView loadAd];
     [self.view addSubview:adView];
 }
@@ -53,8 +52,7 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
 
 - (void)viewDidLoad
 {
-    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] init];
-    [adView setAdType:UBEAdTypeDisplayAdBannerSmall];
+    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] initWithAdType:UBEAdTypeDisplayAdBannerSmall];
     [adView setDelegate:self];
     [adView loadAd];
     [self.view addSubview:adView];
