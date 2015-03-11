@@ -21,8 +21,8 @@ A InterstitialAd is an advertisement that will fill the screen with it's content
 - (void)ubeInterstitialAdDidReceiveAd:(UBEInterstitialAd *)interstitialAd
 {
     //Called when the view has received an advertisement and is ready to be shown
-    //You can call the interstitialAd present metodo here, or save it for any other moment you wish to present it.
-    [interstitialAd presentFromViewController:self];
+    //You can call the interstitialAd present method here, or save it for any other moment you wish to present it.
+    [interstitialAd present];
 }
 
 - (void)ubeInterstitialAd:(UBEInterstitialAd *)adView didFailToReceiveAdWithError:(UBEError *)error
