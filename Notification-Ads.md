@@ -33,8 +33,6 @@ Add the following lines in your AppDelegate file.
 
 - (void)application:(UIApplication *)application didReceiveLocalNotification:(UILocalNotification *)notification
 {
-    UBELog(@"Did Receive Local notification");
-    UBELogFile(@"Did Receive Local notification");
     UBEAdvertisement *advertisement = [Ubee didReceivedNotification:notification];
     if (advertisement) {
         //App received the notification while in inactive state
