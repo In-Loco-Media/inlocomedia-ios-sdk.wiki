@@ -1,6 +1,11 @@
 A Notification Ad is a common system notification, the difference is that it is displayed when the user is near a Point Of Interest, even if the application is not running at the time.
 
 ##Usage
+
+For the Notification Ads to work properly, the following Background Modes should be activated at your app Capabilities configuration:
+- Location Update
+- Background Fetch
+
 Add the following lines in your AppDelegate file.
 
 
@@ -26,9 +31,11 @@ Add the following lines in your AppDelegate file.
     return YES;
 }
 
-- (void)applicationDidEnterBackground:(UIApplication *)application
+- (void)application:(UIApplication *)application performFetchWithCompletionHandler:(void (^)(UIBackgroundFetchResult))completionHandler
 {
-    [Ubee applicationDidEnterBackground];
+    [Ubee applicationPerformFetchWithResult:^(UIBackgroundFetchResult fetchResult) {
+        completionHandler(fetchResult);
+    }];
 }
 
 - (void)application:(UIApplication *)application didReceiveLocalNotification:(UILocalNotification *)notification
@@ -41,3 +48,5 @@ Add the following lines in your AppDelegate file.
 
 ```
 > Tip: The advertisement contains the property url that is the content that was set on the notification url parameter.
+ 
+> Important: The Notification Ads utilizes Background Fetch and Significant Location Updates. If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
