@@ -51,4 +51,4 @@ Add the following lines in your AppDelegate file.
  
 > Important: The Notification Ads utilizes Background Fetch and Significant Location Updates. If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
 
-> In Development mode it will ignore all logic notification capping/interval between requests 
+> In development mode it will ignore all logic notification regarding capping and interval between requests
