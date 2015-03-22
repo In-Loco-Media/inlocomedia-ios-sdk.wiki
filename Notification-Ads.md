@@ -50,3 +50,5 @@ Add the following lines in your AppDelegate file.
 > Tip: The advertisement contains the property url that is the content that was set on the notification url parameter.
  
 > Important: The Notification Ads utilizes Background Fetch and Significant Location Updates. If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
+
+> In Development mode it will ignore all logic notification capping/interval between requests 
