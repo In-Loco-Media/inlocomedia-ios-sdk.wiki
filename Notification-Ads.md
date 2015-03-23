@@ -24,7 +24,7 @@ Add the following lines in your AppDelegate file.
 	
     [Ubee initWithOptions:options];    
     
-    [Ubee enableNotificationAds:YES];    
+    [Ubee enableNotificationAds];    
 
     UILocalNotification *notification = launchOptions[UIApplicationLaunchOptionsLocalNotificationKey];
     if (notification) {
