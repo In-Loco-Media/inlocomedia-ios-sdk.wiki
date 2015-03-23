@@ -2,12 +2,18 @@ A Notification Ad is a common system notification, the difference is that it is 
 
 ##Usage
 
+####Capabilities
 For the Notification Ads to work properly, the following Background Modes should be activated at your app Capabilities configuration:
 - Location Update
 - Background Fetch
 
-Add the following lines in your AppDelegate file.
 
+####Info.plist
+At the Info.Plist create a new property with the Key "NSLocationAlwaysUsageDescription" and a description text for requesting the user location in background.
+
+
+####Code
+Add the following lines in your AppDelegate file.
 
 ```objective-c
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
