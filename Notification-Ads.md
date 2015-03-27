@@ -53,8 +53,12 @@ Add the following lines in your AppDelegate file.
 }
 
 ```
-> Tip: The advertisement contains the property url that is the content that was set on the notification url parameter.
- 
-> Important: The Notification Ads utilizes Background Fetch and Significant Location Updates. If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
+> - Tip: The advertisement contains the property url that is the content that was set on the notification url parameter.
 
-> In development mode it will ignore all logic notification regarding capping and interval between requests
+> - Important: The Notification Ads utilizes Background Fetch and Significant Location Updates. If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
+
+> - In development mode the minimum interval between notification requests is set to 15 seconds.
+
+> - Tip: To simulate a Background Fetch update, with a connected device or simulator, select XCode Menu -> Debug -> Simulate Background Fetch
+
+> - Tip: To simulate significant location changes in the simulator, select iOS Simulator Menu -> Debug -> Location -> Freeway Drive
