@@ -30,7 +30,8 @@ Add the following lines in your AppDelegate file.
     if (notification) {
         UBEAdvertisement *advertisement = [Ubee didReceivedNotification:notification];
         if (advertisement) {
-            //App was launched by the notification
+            // The notification was clicked while the app was not running
+            [self handleNotificationAdvertisement:advertisement];
         }
     }
 
@@ -48,8 +49,19 @@ Add the following lines in your AppDelegate file.
 {
     UBEAdvertisement *advertisement = [Ubee didReceivedNotification:notification];
     if (advertisement) {
-        //App received the notification while in inactive state
+        // This method is called when your app receives a notification while running in background
+        // or when the notification is clicked while the app is running in background
+        [self handleNotificationAdvertisement:advertisement];
     }
+}
+
+- (void)handleNotificationAdvertisement:(UBEAdvertisement *)advertisement
+{
+    /*
+        A Notification Ad was clicked or it was received while the app was running.
+        Implement here what your app should do.
+        I.e. open a dialog, the browser, a movie or another view controller.
+    */
 }
 
 ```
