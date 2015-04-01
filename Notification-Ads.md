@@ -1,5 +1,7 @@
 A Notification Ad is a common system notification, the difference is that it is displayed when the user is near a Point Of Interest, even if the application is not running at the time.
 
+> Important: The SDK creates notification that are displayed when the user approaches points of interest registered in the publisher's account. The notification click action should be implemented by the publisher as described in the code below.
+
 ##Usage
 
 ####Capabilities
