@@ -13,7 +13,8 @@ The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMe
 The integration is simple:
 
  1. Download the latest [**InLocoMedia Adapters Library**] [inlocomedia-adapters];
- 2. Add the headers and library file (.a) to your project
+ 2. Unzip the file;
+ 3. Add the headers and library file (.a) to your project;
 
 ![library_files]
 ![add_admob_library_files]
