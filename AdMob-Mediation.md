@@ -36,6 +36,9 @@ Add a new [custom event] [custom_event_guide] in the AdMob Web Interface with th
 
 ![add_interstitial_custom_event]
 
+> If you have the following error: 'Custom Event class UBEGADInterstitialAdapter does not conform to the GADCustomEventBanner protocol', verify if you placed the correct UBEGADBannerAdapter as a Banner and UBEGADInterstitialAdapter as a Interstitial
+ 
+
 Supported Formats
 ===
 The **InLocoMediaAdapter** supports the following AdMob formats:
