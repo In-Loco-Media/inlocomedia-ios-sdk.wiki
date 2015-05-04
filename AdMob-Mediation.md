@@ -50,6 +50,18 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 - Smart Banner
 - InterstitialAd
 
+Compatibility
+===
+If you are having trouble, verify if you are using the correct mediation version for the current SDK you are using
+
+
+|     Mediation Version     |       SDK Version       |
+|---------------------------|-------------------------|
+|       [1.2]               |           1.8.+         |
+|       [1.1]               |        1.5.0~1.5.2      |
+
+[1.1]: https://s3.amazonaws.com/mobile-api/IOS/1.5/Release+Files/1.5.0/libInLocoMediaAdMobAdapters-1.1.0.zip
+[1.2]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Adapters/InLocoMediaAdMobAdapters-1.2.0.zip
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Release+Files/1.6.0/InLocoMediaAdMobAdapters-1.2.0.zip
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-banner-custom-event.png
 [add_interstitial_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-interstitial-custom-event.png
