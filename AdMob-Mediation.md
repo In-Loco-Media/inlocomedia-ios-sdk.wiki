@@ -57,7 +57,7 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|       [1.2]               |           1.8.+         |
+|       [1.2]               |           1.6.+         |
 |       [1.1]               |        1.5.0~1.5.2      |
 
 [1.1]: https://s3.amazonaws.com/mobile-api/IOS/1.5/Release+Files/1.5.0/libInLocoMediaAdMobAdapters-1.1.0.zip
