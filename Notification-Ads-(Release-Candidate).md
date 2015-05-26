@@ -47,6 +47,16 @@ Add the following lines in your AppDelegate file.
     }];
 }
 
+- (void)application:(UIApplication *)application didRegisterUserNotificationSettings:(UIUserNotificationSettings *)notificationSettings
+{
+    [Ubee applicationDidRegisterUserNotificationSettings];
+}
+
+- (void)applicationDidBecomeActive:(UIApplication *)application
+{
+    [Ubee applicationDidBecomeActive];
+}
+
 - (void)application:(UIApplication *)application didReceiveLocalNotification:(UILocalNotification *)notification
 {
     UBEAdvertisement *advertisement = [Ubee didReceivedNotification:notification];
