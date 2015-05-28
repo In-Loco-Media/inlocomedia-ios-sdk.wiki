@@ -48,9 +48,7 @@ Download the [NativeLarge][native_large_bundle] bundle above (For the Example), 
 ```objective-c
 - (void)viewDidLoad
 {
-    UBENativeAdView *nativeAdView = [[UBENativeAdView alloc] initWithFrame:CGRectMake(0, 0, 320, 335)];
-    [nativeAdView setNibName:@"NativeLarge"];
-    [nativeAdView setAdType:UBEAdTypeNativeAdLarge];
+    UBEAdView *nativeAdView = [[UBEAdView alloc] initWithNativeAdType:UBEAdTypeNativeAdSmall andNibName:@"NativeLarge"];
     [nativeAdView loadAd];    
     [self.view addSubview:nativeAdView];
 }
@@ -66,10 +64,8 @@ Download the [NativeLarge][native_large_bundle] bundle above (For the Example), 
 
 - (void)viewDidLoad
 {
-    UBENativeAdView *nativeAdView = [[UBENativeAdView alloc] initWithFrame:CGRectMake(0, 0, 320, 335)];
+    UBEAdView *nativeAdView = [[UBEAdView alloc] initWithNativeAdType:UBEAdTypeNativeAdSmall andNibName:@"NativeLarge"];
     [nativeAdView setDelegate:self];
-    [nativeAdView setNibName:@"NativeLarge"];
-    [nativeAdView setAdType:UBEAdTypeNativeAdLarge];
     [nativeAdView loadAd];
     [self.view addSubview:nativeAdView];
 }
