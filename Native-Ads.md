@@ -94,7 +94,7 @@ Using Interface Builder
 ==
 
 You can load the advertisements using only the Interface Builder.
-For that, you must put a UIView on your storyboard/xib file, set it's custom class to UBENativeAdView and set the required User Defined Runtime Attributes: adTypeKey and the nibName. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
+For that, you must put a UIView on your storyboard/xib file, set it's custom class to UBEAdView and set the required User Defined Runtime Attributes: adTypeKey and the nibName. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
 
 ####Important Attributes when Using Interface Builder
 
