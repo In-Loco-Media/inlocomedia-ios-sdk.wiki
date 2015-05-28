@@ -35,7 +35,7 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
 
 - (void)viewDidLoad
 {
-    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] initWithAdType:UBEAdTypeDisplayAdBannerSmall];
+    UBEAdView *adView = [[UBEAdView alloc] initWithDisplayAdType:UBEAdTypeDisplayAdBannerSmall];
     [adView loadAd];
     [self.view addSubview:adView];
 }
@@ -52,7 +52,7 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
 
 - (void)viewDidLoad
 {
-    UBEDisplayAdView *adView = [[UBEDisplayAdView alloc] initWithAdType:UBEAdTypeDisplayAdBannerSmall];
+    UBEAdView *adView = [[UBEAdView alloc] initWithDisplayAdType:UBEAdTypeDisplayAdBannerSmall];
     [adView setDelegate:self];
     [adView loadAd];
     [self.view addSubview:adView];
@@ -81,7 +81,7 @@ Using Interface Builder
 ==
 
 You can load the advertisements using the Interface Builder.
-For that, you must put a UIView on your storyboard/xib file, set it's custom class to UBEDisplayAdView and set the required User Defined Runtime Attribute: adTypeKey. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
+For that, you must put a UIView on your storyboard/xib file, set it's custom class to UBEAdView and set the required User Defined Runtime Attribute: adTypeKey. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
 
 ####Important Attributes when Using Interface Builder
 
@@ -101,7 +101,7 @@ Since the AdViewType is an enum, and using numbers to represent each type would 
   * UBEAdTypeDisplayAdTile: adTypeKey = **display_tile**
   * UBEAdTypeDisplayAdFullBannerIAB: adTypeKey = **display_banner_full_iab**
   
-[![Image][display_banner_small_example]][display_banner_small_example]
+[[Image][display_banner_small_example]][display_banner_small_example]
 
 
 Aditional Configuration Parameters
@@ -119,7 +119,7 @@ Aditional Configuration Parameters
 ## Usage:
 
 ```java 
-UBEDisplayAdView adView = [...];
+UBEAdView adView = [...];
 
 //Sets the AdView request timeout. This timeout is only for searching if there is Ads Available.
 [adView setRefreshInterval:kUBEAdRequestTimeout] //Default 15 seconds.
