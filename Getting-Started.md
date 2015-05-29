@@ -28,7 +28,7 @@ Frameworks:
 source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '7.0'
 
-pod 'InLocoMedia-Ads-SDK', '~> 1.6'
+pod 'InLocoMedia-Ads-SDK', '~> 1.6.1'
 ```
 
 2b. Using the SDK download
