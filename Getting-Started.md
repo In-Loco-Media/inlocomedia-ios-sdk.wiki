@@ -1,7 +1,7 @@
 Requirements:
 ===
 * Xcode 5.1 or higher
-* Deployment target of 6.0 or higher
+* Deployment target of 7.0 or higher
 
 Frameworks:
 ---
@@ -26,7 +26,7 @@ Frameworks:
 
 ```cocoapods
 source 'https://github.com/CocoaPods/Specs.git'
-platform :ios, '6.0'
+platform :ios, '7.0'
 
 pod 'InLocoMedia-Ads-SDK', '~> 1.6'
 ```
