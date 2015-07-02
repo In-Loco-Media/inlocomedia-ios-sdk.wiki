@@ -50,7 +50,7 @@ pod 'InLocoMedia-Ads-SDK', '~> 1.6.1'
 3. Enabling Location on your APP
 ===
 
-Most of our Advertisements needs CoreLocation for targeting. Since IOS 8 update, it's necessary to add one of the following keys to your Info.plist file:
+Most of our most valuable Advertisements needs CoreLocation for targeting. Since IOS 8 update, it's necessary to add one of the following keys to your Info.plist file:
 * **NSLocationWhenInUseUsageDescription**
 * **NSLocationAlwaysUsageDescription**
 
