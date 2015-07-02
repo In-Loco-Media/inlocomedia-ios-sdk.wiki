@@ -107,7 +107,7 @@ Samples
 ===
 * See the Example Project (It's already included on this repository, it's at samples/Inlocomedia-Ads-Sample/)
 
-Show logs
+Verbose Mode
 ===
 - You can enable the verbose mode by the **setLogEnabled:** method in the **UBEOptions**.
 - If enabled, all SDK log messages will be written in the Console.
