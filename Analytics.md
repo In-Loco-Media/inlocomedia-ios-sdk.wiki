@@ -5,3 +5,5 @@ Integration:
 * If there is anything wrong with the integration, you will see the error shown in your log. 
 
 > The SDK log messages are prefixed with the tag "InLocoMedia"
+
+> Warning: Apple has some restrictions about using the Advertising identifier without directly showing ads. So if you accept to use the SDK For Analytics only, and your app does not use anything ad related, the app submission to the store may be refused.
