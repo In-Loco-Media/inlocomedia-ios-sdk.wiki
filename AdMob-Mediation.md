@@ -21,24 +21,39 @@ The integration is simple:
 
 3. Add an AdMob Custom Event
 ---
-## Banner
+1. **Sign in** to your [AdMob][admob] account.
+2. Click the **Monetize** tab.
+3. Under **All apps** on the left-hand side, select the app you want to update.
+4. Click **Edit mediation** to the right of the ad unit you want to modify.
+5. Click **+ New ad network**.
+6. Click **+ Custom event**.
+7. Fill the fields with the following attributes:
+8. For Banner:
+   - Class Name: **UBEGADBannerAdapter** 
+   - Label: **InLocoMedia**
 
-Add a new [custom event] [custom_event_guide] in the AdMob Web Interface with these attributes:
-- Class Name: **UBEGADBannerAdapter** 
-- Label: **InLocoMedia**
+   ![add_custom_event_ios]
 
-![add_custom_event]
+9. For Interstitial IOS:
+   - Class Name: **UBEGADInterstitialAdapter** 
+   - Label: **InLocoMedia**
 
-## Interstitial
-Add a new [custom event] [custom_event_guide] in the AdMob Web Interface with these attributes:
-- Class Name: **UBEGADInterstitialAdapter** 
-- Label: **InLocoMedia**
+   ![add_interstitial_custom_event_ios]
 
-![add_interstitial_custom_event]
+10. Click **Continue**.
+11. Allocate traffic by entering an eCPM value for the custom event. Put the recommended values for the specific AdUnit type (One for banners and other for Interstitial)
 
+> If you have any doubts on creating the Custom Event, click [here] [custom_event_guide]
+Supported Formats.
+
+> **Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner**
 
 > If you have the following error: **Custom Event class UBEGADInterstitialAdapter does not conform to the GADCustomEventBanner protocol**, verify if you placed the correct UBEGADBannerAdapter as a Banner and UBEGADInterstitialAdapter as a Interstitial
- 
+
+> Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner. 
+
+> Ask us the current eCPM here: monetization@inlocomedia.com. 
+
 
 Supported Formats
 ===
@@ -63,8 +78,9 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.1]: https://s3.amazonaws.com/mobile-api/IOS/1.5/Release+Files/1.5.0/libInLocoMediaAdMobAdapters-1.1.0.zip
 [1.2]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Adapters/InLocoMediaAdMobAdapters-1.2.0.zip
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Release+Files/1.6.0/InLocoMediaAdMobAdapters-1.2.0.zip
-[add_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-banner-custom-event.png
-[add_interstitial_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-interstitial-custom-event.png
+[add_custom_event_ios]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-banner-custom-event.png
+[add_interstitial_custom_event_ios]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-interstitial-custom-event.png
 [library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/add_library_files_1.png
 [add_admob_library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_add_library_files_2.png
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
+
