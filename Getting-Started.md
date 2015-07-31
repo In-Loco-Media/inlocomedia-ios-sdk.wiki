@@ -11,7 +11,9 @@ Frameworks:
 * SystemConfiguration Framework
 * UIKit Framework
 * CoreTelephony Framework
-
+* EventKit Framework
+* EventKitUI Framework
+* MediaPlayer Framework
 
 1. Register your APP
 ===
