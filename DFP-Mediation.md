@@ -25,6 +25,16 @@ Select the intended ad type to follow the integration:
 - [**Smart Banner**](DFP-Smart-Banner)
 - [**Interstitial**](DFP-Interstitial)
 
+Compatibility
+===
+If you are having trouble, verify if you are using the correct mediation version for the current SDK you are using
+
+
+|     Mediation Version     |       SDK Version       |
+|---------------------------|-------------------------|
+|       [1.2]               |           1.6.+         |
+|       [1.1]               |        1.5.0~1.5.2      |
+
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/Latest/libInLocoMediaAdMobAdapters.zip
 [add_interstitial_custom_event]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_mediation_add-interstitial-custom-event.png
 [library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/add_library_files_1.png
