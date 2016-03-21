@@ -122,7 +122,7 @@ Verbose Mode
 [framework]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Release+Files/1.6.1/UbeeAPI-1.6.1.zip
 [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
 [create_app]: https://accounts.inlocomedia.com/publishers/applications/new
-[link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
+[link_framework_tutorial_image]: https://developer.apple.com/library/mac/qa/qa1490/Art/qa1490_other_linker_flags_xcode_5.png "Linking Framework Example"
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
 [CoreLocationDocumentation]: https://developer.apple.com/library/ios/documentation/CoreLocation/Reference/CLLocationManager_Class/index.html#//apple_ref/occ/instm/CLLocationManager/requestWhenInUseAuthorization
 [cocoapods]: http://guides.cocoapods.org/using/getting-started.html
