@@ -4,26 +4,22 @@ Native ads are advertisements that allow you to customize it according the look 
 
 In general, native ads have a combination of the following elements:
 
-* **Title** (UBETitleLabel class)
-* **Description** (UBEDescriptionLabel class)
-* **Highlight text** (UBEHighlightLabel class)
-* **Icon** (UBEIconImageView class)
-* **Content image** (UBEContentImageView class)
-* **Button** (UBEButton class)
-* **Price** (UBEPriceLabel class)
-* **OriginalPrice** (UBEOriginalPriceLabel class)
-* **Percentage** (UBEDiscountLabel class)
+* **Title** (UILabel class)
+* **Description** (UILabel class)
+* **Highlight text** (UILabel class)
+* **Icon** (UBEWebImageView class)
+* **Content image** (UBEWebImageView class)
+* **Button** (UIButton class)
 
-There are 3 predefined types of Native Ad: Small, Large and Coupon.
+There are 2 predefined types of Native Ad: Small, Large.
 
   * **UBEAdTypeNativeAdSmall**
   * **UBEAdTypeNativeAdLarge**
-  * **UBEAdTypeNativeAdCoupon**
     
 Each type disposes the elements in a different way.
-The default xib files of each contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like.
+The default xib (the one used on AdSamples) file contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like. A valid xib will at least the **Title** and one of the **Image**(Content or Icon).
 
-> **You can't change each element view class nor remove any of the elements.**
+> **You should not change any element view class.**
 
 ## Complete Ads Bundle
 You need the bundle above for the images and xib that the each advertisement you use. You can **[download][complete_bundle]** the complete bundle for all ads, or just each of them individually (on the links bellow). It contains the nib file for each ad style and some images as the default style.
@@ -36,10 +32,7 @@ You need the bundle above for the images and xib that the each advertisement you
 ####[Download here] [native_large_bundle]
 ![native_large_guideline]
 
-## Native Coupon Bundle
-####[Download here]  [native_coupon_bundle]
 (Contact-us if you want to choose this style: hi@ubee.in)
-![native_coupon_guideline]
 
 ## Quick usage:
 
@@ -51,7 +44,21 @@ Download the [NativeLarge][native_large_bundle] bundle above (For the Example), 
     UBEAdView *nativeAdView = [[UBEAdView alloc] initWithNativeAdType:UBEAdTypeNativeAdSmall andNibName:@"NativeLarge"];
     [nativeAdView loadAd];    
     [self.view addSubview:nativeAdView];
-}
+
+    //Add auto-layout if necessary
+    adView.translatesAutoresizingMaskIntoConstraints = NO;
+    [self.view addConstraints:[NSLayoutConstraint constraintsWithVisualFormat:@"H:|[adView]|"
+                                                                      options:0
+                                                                      metrics:nil
+                                                                        views:views]];
+    [self.view addConstraint:[NSLayoutConstraint constraintWithItem:adView
+                                                          attribute:NSLayoutAttributeHeight
+                                                          relatedBy:0
+                                                             toItem:self.view
+                                                          attribute:NSLayoutAttributeHeight
+                                                         multiplier:0.6
+                                                           constant:0]];
+} 
 ```
  
 ### Listening to the view delegate methods
@@ -108,9 +115,8 @@ Since the AdViewType is an enum, and using numbers to represent each type would 
 
   * UBEAdTypeNativeAdSmall: adTypeKey = **native_small**
   * UBEAdTypeNativeAdLarge: adTypeKey = **native_large**
-  * UBEAdTypeNativeAdCoupon: adTypeKey = **native_coupon**
 
-> Remember to set the UIView size for the expected xib size.
+> Remember to set the UIView size for the expected xib size, or use auto-layout correctly.
 
 ##Example
 
@@ -119,14 +125,12 @@ Since the AdViewType is an enum, and using numbers to represent each type would 
 
 <Links>
 
-[complete_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeAdsCompleteBundle.zip
-[native_small_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeNativeAdSmallBundle.zip
-[native_large_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeNativeAdLargeBundle.zip
-[native_coupon_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeNativeAdCouponBundle.zip
+[complete_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/UbeeAdsCompleteBundle.zip
+[native_small_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/UbeeNativeAdSmallBundle.zip
+[native_large_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/UbeeNativeAdLageBundle.zip
 
-[native_small_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_small_guideline.png
-[native_large_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_large_guideline.png
-[native_coupon_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_coupon_guideline.png
+[native_small_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_small_guideline.png
+[native_large_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_large_guideline.jpeg
 
-[xib_native_ad_with_interface_builder_example]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_with_interface_builder_example.png
-[native_ad_xib_example]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_xib_example.png
+[xib_native_ad_with_interface_builder_example]:https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_interface_build_example.png
+[native_ad_xib_example]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_xib_example.png
