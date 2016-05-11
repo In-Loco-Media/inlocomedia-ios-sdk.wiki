@@ -22,6 +22,7 @@ The default xib (the one used on AdSamples) file contains the necessary data for
 > **You should not change any element view class.**
 
 ## Complete Ads Bundle
+####[Download here] [complete_bundle]
 You need to download the bundle to get the images and xib if you want to use our samples native ads. You can **[download][complete_bundle]** the complete bundle for all native ads types, or just each of them individually (on the links bellow). It contains the xib file for each ad style and some images as the default style.
 
 ## Native Small Bundle
