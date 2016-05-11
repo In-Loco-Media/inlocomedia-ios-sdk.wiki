@@ -33,8 +33,6 @@ You need to download the bundle to get the images and xib if you want to use our
 ####[Download here] [native_large_bundle]
 ![native_large_guideline]
 
-(Contact-us if you want to choose this style: hi@ubee.in)
-
 ## Quick usage:
 
 Download the [NativeLarge][native_large_bundle] bundle above (For the Example), extract the zip file, and drag the folder to your project to import the xib and dependencies.
