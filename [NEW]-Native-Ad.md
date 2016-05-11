@@ -17,12 +17,12 @@ There are 2 predefined types of Native Ad: Small, Large.
   * **UBEAdTypeNativeAdLarge**
     
 Each type disposes the elements in a different way.
-The default xib (the one used on AdSamples) file contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like. A valid xib will at least the **Title** and one of the **Image**(Content or Icon).
+The default xib (the one used on AdSamples) file contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like. A valid xib will at least the **Title** and one of the **Image** (Content or Icon).
 
 > **You should not change any element view class.**
 
 ## Complete Ads Bundle
-You need the bundle above for the images and xib that the each advertisement you use. You can **[download][complete_bundle]** the complete bundle for all ads, or just each of them individually (on the links bellow). It contains the nib file for each ad style and some images as the default style.
+You need to download the bundle to get the images and xib if you want to use our samples native ads. You can **[download][complete_bundle]** the complete bundle for all native ads types, or just each of them individually (on the links bellow). It contains the xib file for each ad style and some images as the default style.
 
 ## Native Small Bundle
 ####[Download here] [native_small_bundle]
