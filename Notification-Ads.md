@@ -49,7 +49,7 @@ Add the following lines in your AppDelegate file.
 
 - (void)application:(UIApplication *)application didReceiveLocalNotification:(UILocalNotification *)notification
 {
-    UBEAdvertisement *advertisement = [Ubee didReceivedNotification:notification];
+    UBEAdvertisement *advertisement = [Ubee didReceiveNotification:notification];
     if (advertisement) {
         // This method is called when your app receives a notification while running in background
         // or when the notification is clicked while the app is running in background
