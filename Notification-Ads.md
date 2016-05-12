@@ -30,7 +30,7 @@ Add the following lines in your AppDelegate file.
 
     UILocalNotification *notification = launchOptions[UIApplicationLaunchOptionsLocalNotificationKey];
     if (notification) {
-        UBEAdvertisement *advertisement = [Ubee didReceivedNotification:notification];
+        UBEAdvertisement *advertisement = [Ubee didReceiveNotification:notification];
         if (advertisement) {
             // The notification was clicked while the app was not running
             [self handleNotificationAdvertisement:advertisement];
