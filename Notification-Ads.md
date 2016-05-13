@@ -67,12 +67,22 @@ Add the following lines in your AppDelegate file.
 }
 
 ```
-> - Tip: The advertisement contains the property url that is the content that was set on the notification url parameter.
+> - **Important**: The Notification Ads utilizes Background Fetch, Significant Location Updates and Region Monitoring (Geofencing). If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
 
-> - Important: The Notification Ads utilizes Background Fetch, Significant Location Updates and Region Monitoring (Geofencing). If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
+> - **Important**: [Human Interface Guidelines]
+
+> - **Important**: In some cases, Apple may request an explanation[1] about the reason that your application is using the background location services. We strongly recommend that during the submission, you clarify in detail the purpose of using this type of service. Example: Imagine you have an app that offers discount coupons for restaurants. Depending on the time and current location, the application checks which registered restaurants are close to the user, sends a notification with the discount coupon. So, the user can use it or not.
+Apple can not see this purpose during the review because the execution of this service depends on the context.
+For the above example, a valid answer would be: *"I need to collect current location because my application sends to the user discount coupons for restaurants based on time and current location by using Region Monitoring and Significant Location Updates.”*
 
 > - In development mode the minimum interval between notification requests is set to 10 seconds.
+
+> - Tip: The advertisement contains the property url that is the content that was set on the notification url parameter.
 
 > - Tip: To simulate a Background Fetch update, with a connected device or simulator, select XCode Menu -> Debug -> Simulate Background Fetch
 
 > - Tip: To simulate significant location changes in the simulator, select iOS Simulator Menu -> Debug -> Location -> Freeway Drive
+
+*[1] App Store Review Guidelines, [topic 4.5].*
+
+[topic 4.5]: https://developer.apple.com/app-store/review/guidelines/#location
