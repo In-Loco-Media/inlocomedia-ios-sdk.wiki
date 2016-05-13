@@ -69,8 +69,6 @@ Add the following lines in your AppDelegate file.
 ```
 > - **Important**: The Notification Ads utilizes Background Fetch, Significant Location Updates and Region Monitoring (Geofencing). If your app requires any of these features, it may not work properly as the API may require to activate or deactivate them.
 
-> - **Important**: [Human Interface Guidelines]
-
 > - **Important**: In some cases, Apple may request an explanation[1] about the reason that your application is using the background location services. We strongly recommend that during the submission, you clarify in detail the purpose of using this type of service. Example: Imagine you have an app that offers discount coupons for restaurants. Depending on the time and current location, the application checks which registered restaurants are close to the user, sends a notification with the discount coupon. So, the user can use it or not.
 Apple can not see this purpose during the review because the execution of this service depends on the context.
 For the above example, a valid answer would be: *"I need to collect current location because my application sends to the user discount coupons for restaurants based on time and current location by using Region Monitoring and Significant Location Updates.”*
