@@ -6,13 +6,13 @@ When a AdView or a InterstitialAd is being loaded, you can pass an AdRequest to 
 To save a new request, all you need to do is follow the lines bellow:
 
 ```objective-c
-UBEAdRequest *adRequest = [[UBEAdRequest alloc] init];
+ILMAdRequest *adRequest = [[ILMAdRequest alloc] init];
 [adRequest saveAsDefaultAdRequest];
 ```
 
 And to reset the saved request, just use the piece of code bellow
 ```objetive-c
-[UBEAdRequest resetDefaultAdRequest]
+[ILMAdRequest resetDefaultAdRequest]
 ```
 
 
@@ -25,8 +25,8 @@ We estimate most of the data but if you wish to set some information, you just n
 You can set both the age and the gender for the AdRequest target.
 
 ```objective-c
-UBEAdRequest *adRequest = [[UBEAdRequest alloc] init];
-UBEUserProfile *profile = [[UBEUserProfile alloc] initWithAge:<Age> andGender:<UBEGenderMale | UBEGenderFemale | UBEGenderUndefined>];
+ILMAdRequest *adRequest = [[ILMAdRequest alloc] init];
+ILMUserProfile *profile = [[ILMUserProfile alloc] initWithAge:<Age> andGender:<ILMGenderMale | ILMGenderFemale | ILMGenderUndefined>];
 [adRequest setUserProfile:userProfile];
 [adRequest saveAsDefaultAdRequest];
 ```
@@ -40,7 +40,7 @@ You can refuse the location requests by utilizing the following lines on the ini
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
     [...]
-    UBEOptions *options = [[UBEOptions alloc] init];
+    ILMOptions *options = [[ILMOptions alloc] init];
     [options setLocationEnabled:NO]; // YES by default
     [...]
 }
@@ -52,7 +52,7 @@ You can refuse the location requests by utilizing the following lines on the ini
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
     [...]
-    UBEOptions *options = [[UBEOptions alloc] init];
+    ILMOptions *options = [[ILMOptions alloc] init];
     [options setLocationRequestAtStartEnabled:NO]; //YES by default
     [...]
 }

@@ -29,13 +29,13 @@ The integration is simple:
 6. Click **+ Custom event**.
 7. Fill the fields with the following attributes:
 8. For Banner:
-   - Class Name: **UBEGADBannerAdapter** 
+   - Class Name: **ILMGADBannerAdapter** 
    - Label: **InLocoMedia**
 
    ![add_custom_event_ios]
 
 9. For Interstitial IOS:
-   - Class Name: **UBEGADInterstitialAdapter** 
+   - Class Name: **ILMGADInterstitialAdapter** 
    - Label: **InLocoMedia**
 
    ![add_interstitial_custom_event_ios]
@@ -48,7 +48,7 @@ Supported Formats.
 
 > **Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner**
 
-> If you have the following error: **Custom Event class UBEGADInterstitialAdapter does not conform to the GADCustomEventBanner protocol**, verify if you placed the correct UBEGADBannerAdapter as a Banner and UBEGADInterstitialAdapter as a Interstitial
+> If you have the following error: **Custom Event class ILMGADInterstitialAdapter does not conform to the GADCustomEventBanner protocol**, verify if you placed the correct ILMGADBannerAdapter as a Banner and ILMGADInterstitialAdapter as a Interstitial
 
 > Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner. 
 

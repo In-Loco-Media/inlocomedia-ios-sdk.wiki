@@ -24,7 +24,7 @@ And add the url receive method on your AppDelegate file.
 ```objective-c
 - (BOOL)application:(UIApplication *)application openURL:(NSURL *)url sourceApplication:(NSString *)sourceApplication annotation:(id)annotation
 {
-    UBEURLParser *parser = [[UBEURLParser alloc] initWithURL:url];
+    ILMURLParser *parser = [[ILMURLParser alloc] initWithURL:url];
     
     if ([url.scheme isEqualToString:@"<your_scheme>"]) {
         NSString *identifier = [parser valueForQueryParameter:@"<your_key>"];

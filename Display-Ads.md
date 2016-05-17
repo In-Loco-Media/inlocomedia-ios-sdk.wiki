@@ -32,11 +32,11 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
 ### Quick usage:
 
 ```objective-c
-#import <UbeeAPI/Ubee.h>
+#import <InLocoMediaAPI/InLocoMedia.h>
 
 - (void)viewDidLoad
 {
-    UBEAdView *adView = [[UBEAdView alloc] initWithDisplayAdType:UBEAdTypeDisplayAdBannerSmall];
+    ILMAdView *adView = [[ILMAdView alloc] initWithDisplayAdType:ILMAdTypeDisplayAdBannerSmall];
     [adView loadAd];
     [self.view addSubview:adView];
 }
@@ -44,30 +44,30 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
 ####If you wish to listen to the view delegate methods
 
 ```objective-c 
-#import <UbeeAPI/Ubee.h>
+#import <InLocoMediaAPI/InLocoMedia.h>
 
-@interface ViewController () <UBEAdViewDelegate> 
+@interface ViewController () <ILMAdViewDelegate> 
 @end
 
 @implementation ViewController
 
 - (void)viewDidLoad
 {
-    UBEAdView *adView = [[UBEAdView alloc] initWithDisplayAdType:UBEAdTypeDisplayAdBannerSmall];
+    ILMAdView *adView = [[ILMAdView alloc] initWithDisplayAdType:ILMAdTypeDisplayAdBannerSmall];
     [adView setDelegate:self];
     [adView loadAd];
     [self.view addSubview:adView];
 }
 
-- (void)ubeAdViewDidReceiveAd:(UBEAdView *)adView 
+- (void)ubeAdViewDidReceiveAd:(ILMAdView *)adView 
 {
     //Called when the view has received an advertisement and will load the image
 }
-- (void)ubeAdView:(UBEAdView *)adView didFailToReceiveAdWithError:(UBEError *)error 
+- (void)ubeAdView:(ILMAdView *)adView didFailToReceiveAdWithError:(ILMError *)error 
 {
     //Called when the ad request has failed.
 }
-- (BOOL)ubeAdViewWillPerformClick:(UBEAdView *)adView 
+- (BOOL)ubeAdViewWillPerformClick:(ILMAdView *)adView 
 {
     //This will be called after the view is clicked and before the click action is performed
 
@@ -82,7 +82,7 @@ Using Interface Builder
 ==
 
 You can load the advertisements using the Interface Builder.
-For that, you must put a UIView on your storyboard/xib file, set it's custom class to UBEAdView and set the required User Defined Runtime Attribute: adTypeKey. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
+For that, you must put a UIView on your storyboard/xib file, set it's custom class to ILMAdView and set the required User Defined Runtime Attribute: adTypeKey. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
 
 ####Important Attributes when Using Interface Builder
 
@@ -93,14 +93,14 @@ For that, you must put a UIView on your storyboard/xib file, set it's custom cla
 
 Since the AdViewType is an enum, and using numbers to represent each type would be hard to use, we have the AdTypeKey to set the AdType in the Interface Builder.
 
-  * UBEAdTypeDisplayAdBannerSmall: adTypeKey = **display_banner_small**
-  * UBEAdTypeDisplayAdBannerSmallLandscape: adTypeKey = **display_banner_small_landscape**
-  * UBEAdTypeDisplayAdBannerTablet: adTypeKey = **display_banner_small_tablet**
-  * UBEAdTypeDisplayAdSmartBannerPortrait: adTypeKey = **display_smart_banner_portrait**
-  * UBEAdTypeDisplayAdSmartBannerLandscape: adTypeKey = **display_smart_banner_landscape**
-  * UBEAdTypeDisplayAdBannerLarge: adTypeKey = **display_banner_large**
-  * UBEAdTypeDisplayAdTile: adTypeKey = **display_tile**
-  * UBEAdTypeDisplayAdFullBannerIAB: adTypeKey = **display_banner_full_iab**
+  * ILMAdTypeDisplayAdBannerSmall: adTypeKey = **display_banner_small**
+  * ILMAdTypeDisplayAdBannerSmallLandscape: adTypeKey = **display_banner_small_landscape**
+  * ILMAdTypeDisplayAdBannerTablet: adTypeKey = **display_banner_small_tablet**
+  * ILMAdTypeDisplayAdSmartBannerPortrait: adTypeKey = **display_smart_banner_portrait**
+  * ILMAdTypeDisplayAdSmartBannerLandscape: adTypeKey = **display_smart_banner_landscape**
+  * ILMAdTypeDisplayAdBannerLarge: adTypeKey = **display_banner_large**
+  * ILMAdTypeDisplayAdTile: adTypeKey = **display_tile**
+  * ILMAdTypeDisplayAdFullBannerIAB: adTypeKey = **display_banner_full_iab**
   
 [[Image][display_banner_small_example]][display_banner_small_example]
 
@@ -120,13 +120,13 @@ Aditional Configuration Parameters
 ## Usage:
 
 ```java 
-UBEAdView adView = [...];
+ILMAdView adView = [...];
 
 //Sets the AdView request timeout. This timeout is only for searching if there is Ads Available.
-[adView setRefreshInterval:kUBEAdRequestTimeout] //Default 15 seconds.
+[adView setRefreshInterval:kILMAdRequestTimeout] //Default 15 seconds.
 
 //Auto Refresh
-[adView setRefreshInterval:kUBEAdRefreshIntervalMin]; //30 seconds
+[adView setRefreshInterval:kILMAdRefreshIntervalMin]; //30 seconds
 
 //Load on awake
 [adView setLoadOnAwake:YES];

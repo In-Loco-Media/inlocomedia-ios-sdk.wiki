@@ -1,16 +1,16 @@
 > ###**This style does not monetize advertisement by impression**
 
-You can choose to fill an entire page with advertisements. For that, you just need to use the **UBEAdsTableViewManager**.
+You can choose to fill an entire page with advertisements. For that, you just need to use the **ILMAdsTableViewManager**.
 
-###UBEAdsTableViewManager Methods
- - **initWithAdType:< UBEAdType > andNumberOfAdsPerPage: < NSUIInteger >**
+###ILMAdsTableViewManager Methods
+ - **initWithAdType:< ILMAdType > andNumberOfAdsPerPage: < NSUIInteger >**
  - **fetchNextPage**
  - **count**
  - **loadContentForCell:< UITableViewCell *> atIndexPath:< NSIndexPath * >**
 
 ###Steps:
 
-- Instantiate **UBEAdsTableViewManager** with a number of entries to be fetched after each request, and the type of advertisement you wish to use.
+- Instantiate **ILMAdsTableViewManager** with a number of entries to be fetched after each request, and the type of advertisement you wish to use.
 - Set the cell to contain an NativeAdView or DisplayAdView.
     > [![cell_example]][cell_example]
 
@@ -25,21 +25,21 @@ You can choose to fill an entire page with advertisements. For that, you just ne
 ###Example
 
 ```objective-c
-#import <UbeeAPI/Ubee.h>
+#import <InLocoMediaAPI/InLocoMedia.h>
 
-@interface UBEAdsFeedViewController () 
+@interface ILMAdsFeedViewController () 
 <
 UITableViewDataSource, 
 UIScrollViewDelegate, //Using to notify that it reached the end of the table to fetch more
-UBEAdTableViewManagerDelegate //Listener to when a new page was fetched
+ILMAdTableViewManagerDelegate //Listener to when a new page was fetched
 >
 
-@property (nonatomic, strong) UBEAdsTableViewManager *manager;
+@property (nonatomic, strong) ILMAdsTableViewManager *manager;
 @property UIView *footerView;
 
 @end
 
-@implementation UBEAdsFeedViewController
+@implementation ILMAdsFeedViewController
 
 
 - (void)viewDidLoad
@@ -48,7 +48,7 @@ UBEAdTableViewManagerDelegate //Listener to when a new page was fetched
     
     self.tableView.dataSource = self;
     
-    _manager = [[UBEAdsTableViewManager alloc] initWithAdType:UBEAdTypeNativeAdCoupon andNumberOfAdsPerPage:10];
+    _manager = [[ILMAdsTableViewManager alloc] initWithAdType:ILMAdTypeNativeAdCoupon andNumberOfAdsPerPage:10];
     _manager.delegate = self;
     
     //It's recommended to include some loading while the pages are fetching to notify your user.
@@ -105,13 +105,13 @@ UBEAdTableViewManagerDelegate //Listener to when a new page was fetched
 
 #pragma mark AdManager delegate
 
-- (void)ubeAdManager:(UBEAdsTableViewManager *)adManager didReceiveAds:(NSUInteger)ammountOfAdsReceived
+- (void)ubeAdManager:(ILMAdsTableViewManager *)adManager didReceiveAds:(NSUInteger)ammountOfAdsReceived
 {
     [(UIActivityIndicatorView *)[_footerView viewWithTag:10] stopAnimating];
     [self.tableView reloadData];
 }
 
-- (void)ubeAdManager:(UBEAdsTableViewManager *)adManager didFailToReceiveAdWithError:(UBEError *)error
+- (void)ubeAdManager:(ILMAdsTableViewManager *)adManager didFailToReceiveAdWithError:(ILMError *)error
 {
     [(UIActivityIndicatorView *)[_footerView viewWithTag:10] stopAnimating];
     //No Advertisement Available

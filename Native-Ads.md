@@ -4,21 +4,21 @@ Native ads are advertisements that allow you to customize it according the look 
 
 In general, native ads have a combination of the following elements:
 
-* **Title** (UBETitleLabel class)
-* **Description** (UBEDescriptionLabel class)
-* **Highlight text** (UBEHighlightLabel class)
-* **Icon** (UBEIconImageView class)
-* **Content image** (UBEContentImageView class)
-* **Button** (UBEButton class)
-* **Price** (UBEPriceLabel class)
-* **OriginalPrice** (UBEOriginalPriceLabel class)
-* **Percentage** (UBEDiscountLabel class)
+* **Title** (ILMTitleLabel class)
+* **Description** (ILMDescriptionLabel class)
+* **Highlight text** (ILMHighlightLabel class)
+* **Icon** (ILMIconImageView class)
+* **Content image** (ILMContentImageView class)
+* **Button** (ILMButton class)
+* **Price** (ILMPriceLabel class)
+* **OriginalPrice** (ILMOriginalPriceLabel class)
+* **Percentage** (ILMDiscountLabel class)
 
 There are 3 predefined types of Native Ad: Small, Large and Coupon.
 
-  * **UBEAdTypeNativeAdSmall**
-  * **UBEAdTypeNativeAdLarge**
-  * **UBEAdTypeNativeAdCoupon**
+  * **ILMAdTypeNativeAdSmall**
+  * **ILMAdTypeNativeAdLarge**
+  * **ILMAdTypeNativeAdCoupon**
     
 Each type disposes the elements in a different way.
 The default xib files of each contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like.
@@ -48,7 +48,7 @@ Download the [NativeLarge][native_large_bundle] bundle above (For the Example), 
 ```objective-c
 - (void)viewDidLoad
 {
-    UBEAdView *nativeAdView = [[UBEAdView alloc] initWithNativeAdType:UBEAdTypeNativeAdSmall andNibName:@"NativeLarge"];
+    ILMAdView *nativeAdView = [[ILMAdView alloc] initWithNativeAdType:ILMAdTypeNativeAdSmall andNibName:@"NativeLarge"];
     [nativeAdView loadAd];    
     [self.view addSubview:nativeAdView];
 }
@@ -57,30 +57,30 @@ Download the [NativeLarge][native_large_bundle] bundle above (For the Example), 
 ### Listening to the view delegate methods
 
 ```objective-c
-@interface ViewController () <UBEAdViewDelegate> //Delegate to listen to the callback methods
+@interface ViewController () <ILMAdViewDelegate> //Delegate to listen to the callback methods
 @end
 
 @implementation ViewController
 
 - (void)viewDidLoad
 {
-    UBEAdView *nativeAdView = [[UBEAdView alloc] initWithNativeAdType:UBEAdTypeNativeAdSmall andNibName:@"NativeLarge"];
+    ILMAdView *nativeAdView = [[ILMAdView alloc] initWithNativeAdType:ILMAdTypeNativeAdSmall andNibName:@"NativeLarge"];
     [nativeAdView setDelegate:self];
     [nativeAdView loadAd];
     [self.view addSubview:nativeAdView];
 }
 
-- (void)ubeAdViewDidReceiveAd:(UBEAdView *)adView 
+- (void)ubeAdViewDidReceiveAd:(ILMAdView *)adView 
 {
     //Called when the view has received an advertisement and will load the image
 }
 
-- (void)ubeAdView:(UBEAdView *)adView didFailToReceiveAdWithError:(UBEError *)error 
+- (void)ubeAdView:(ILMAdView *)adView didFailToReceiveAdWithError:(ILMError *)error 
 {
     //Called when the ad request has failed.
 }
 
-- (BOOL)ubeAdViewWillPerformClick:(UBEAdView *)adView 
+- (BOOL)ubeAdViewWillPerformClick:(ILMAdView *)adView 
 {
     //This will be called after the view is clicked and before the click action is performed
 
@@ -94,7 +94,7 @@ Using Interface Builder
 ==
 
 You can load the advertisements using only the Interface Builder.
-For that, you must put a UIView on your storyboard/xib file, set it's custom class to UBEAdView and set the required User Defined Runtime Attributes: adTypeKey and the nibName. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
+For that, you must put a UIView on your storyboard/xib file, set it's custom class to ILMAdView and set the required User Defined Runtime Attributes: adTypeKey and the nibName. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
 
 ####Important Attributes when Using Interface Builder
 
@@ -106,9 +106,9 @@ For that, you must put a UIView on your storyboard/xib file, set it's custom cla
 
 Since the AdViewType is an enum, and using numbers to represent each type would be hard to use, we have the AdTypeKey to set the AdType in the Interface Builder.
 
-  * UBEAdTypeNativeAdSmall: adTypeKey = **native_small**
-  * UBEAdTypeNativeAdLarge: adTypeKey = **native_large**
-  * UBEAdTypeNativeAdCoupon: adTypeKey = **native_coupon**
+  * ILMAdTypeNativeAdSmall: adTypeKey = **native_small**
+  * ILMAdTypeNativeAdLarge: adTypeKey = **native_large**
+  * ILMAdTypeNativeAdCoupon: adTypeKey = **native_coupon**
 
 > Remember to set the UIView size for the expected xib size.
 

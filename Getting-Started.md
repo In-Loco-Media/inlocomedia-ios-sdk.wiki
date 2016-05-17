@@ -64,11 +64,11 @@ You will need to use your application id (app_id) and secret (app_secret) that y
 Just add the line below in the **application:didFinishLaunchingWithOptions:** method of the **AppDelegate**.
 
 ```objective-c
-#import <UbeeAPI/Ubee.h>
+#import <InLocoMediaAPI/InLocoMedia.h>
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    UBEOptions *options = [[UBEOptions alloc] init];
+    ILMOptions *options = [[ILMOptions alloc] init];
 
     //Your production key and secret
     [options setAdsKey:<Your_App_Key>
@@ -80,7 +80,7 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
     //Development mode deactivated
     [options setDevelopmentEnvironment:NO];
 
-    [Ubee initWithOptions:options];
+    [InLocoMedia initWithOptions:options];
     ...
 }
 ```
@@ -88,7 +88,7 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
 Testing
 ===
 ###Development Enviroment
-- The method **setDevelopmentEnvironment:** in the **UBEOptions** includes the development flag in every 
+- The method **setDevelopmentEnvironment:** in the **ILMOptions** includes the development flag in every 
 AdRequest that is made. In this state, only demonstration advertisements will be sent.
 ```objective-c
 [options setDevelopmentEnvironment:YES]; //Development mode enabled
@@ -111,7 +111,7 @@ Samples
 
 Verbose Mode
 ===
-- You can enable the verbose mode by the **setLogEnabled:** method in the **UBEOptions**.
+- You can enable the verbose mode by the **setLogEnabled:** method in the **ILMOptions**.
 - If enabled, all SDK log messages will be written in the Console.
 - By default, the verbose mode is disabled.
 
