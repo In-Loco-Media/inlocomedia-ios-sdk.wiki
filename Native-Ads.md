@@ -1,32 +1,29 @@
-Native ads are advertisements that allow you to customize it according the look and feel of your application.
+Native ads are advertisements that allow you to customize them according to the look and feel of your application.
 
 > After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
 
 In general, native ads have a combination of the following elements:
 
-* **Title** (ILMTitleLabel class)
-* **Description** (ILMDescriptionLabel class)
-* **Highlight text** (ILMHighlightLabel class)
-* **Icon** (ILMIconImageView class)
-* **Content image** (ILMContentImageView class)
-* **Button** (ILMButton class)
-* **Price** (ILMPriceLabel class)
-* **OriginalPrice** (ILMOriginalPriceLabel class)
-* **Percentage** (ILMDiscountLabel class)
+* **Title** (UILabel class)
+* **Description** (UILabel class)
+* **Highlight text** (UILabel class)
+* **Icon** (ILMWebImageView class)
+* **Content image** (ILMWebImageView class)
+* **Button** (UIButton class)
 
-There are 3 predefined types of Native Ad: Small, Large and Coupon.
+There are 2 predefined types of Native Ad: Small, Large.
 
   * **ILMAdTypeNativeAdSmall**
   * **ILMAdTypeNativeAdLarge**
-  * **ILMAdTypeNativeAdCoupon**
     
 Each type disposes the elements in a different way.
-The default xib files of each contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like.
+The default xib (the one used on AdSamples) file contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like. A valid xib will have at least the **Title** and one of the **Images** (Content or Icon).
 
-> **You can't change each element view class nor remove any of the elements.**
+> **You should not change any element view class.**
 
 ## Complete Ads Bundle
-You need the bundle above for the images and xib that the each advertisement you use. You can **[download][complete_bundle]** the complete bundle for all ads, or just each of them individually (on the links bellow). It contains the nib file for each ad style and some images as the default style.
+####[Download here] [complete_bundle]
+You need to download the bundle to get the images and xib if you want to use our samples native ads. You can **[download][complete_bundle]** the complete bundle for all native ad types, or each of them individually (in the links below). The bundle contains the xib file for each ad style and some images as the default styles.
 
 ## Native Small Bundle
 ####[Download here] [native_small_bundle]
@@ -36,14 +33,9 @@ You need the bundle above for the images and xib that the each advertisement you
 ####[Download here] [native_large_bundle]
 ![native_large_guideline]
 
-## Native Coupon Bundle
-####[Download here]  [native_coupon_bundle]
-(Contact-us if you want to choose this style: hi@ubee.in)
-![native_coupon_guideline]
-
 ## Quick usage:
 
-Download the [NativeLarge][native_large_bundle] bundle above (For the Example), extract the zip file, and drag the folder to your project to import the xib and dependencies.
+Download the [Native Large][native_large_bundle] bundle above for this example, extract the zip file, and drag the folder to your project to import the xib and dependencies.
 
 ```objective-c
 - (void)viewDidLoad
@@ -51,7 +43,21 @@ Download the [NativeLarge][native_large_bundle] bundle above (For the Example), 
     ILMAdView *nativeAdView = [[ILMAdView alloc] initWithNativeAdType:ILMAdTypeNativeAdSmall andNibName:@"NativeLarge"];
     [nativeAdView loadAd];    
     [self.view addSubview:nativeAdView];
-}
+
+    //Add auto-layout if necessary
+    adView.translatesAutoresizingMaskIntoConstraints = NO;
+    [self.view addConstraints:[NSLayoutConstraint constraintsWithVisualFormat:@"H:|[adView]|"
+                                                                      options:0
+                                                                      metrics:nil
+                                                                        views:views]];
+    [self.view addConstraint:[NSLayoutConstraint constraintWithItem:adView
+                                                          attribute:NSLayoutAttributeHeight
+                                                          relatedBy:0
+                                                             toItem:self.view
+                                                          attribute:NSLayoutAttributeHeight
+                                                         multiplier:0.6
+                                                           constant:0]];
+} 
 ```
  
 ### Listening to the view delegate methods
@@ -70,17 +76,17 @@ Download the [NativeLarge][native_large_bundle] bundle above (For the Example), 
     [self.view addSubview:nativeAdView];
 }
 
-- (void)ubeAdViewDidReceiveAd:(ILMAdView *)adView 
+- (void)ilmAdViewDidReceiveAd:(ILMAdView *)adView 
 {
     //Called when the view has received an advertisement and will load the image
 }
 
-- (void)ubeAdView:(ILMAdView *)adView didFailToReceiveAdWithError:(ILMError *)error 
+- (void)ilmAdView:(ILMAdView *)adView didFailToReceiveAdWithError:(ILMError *)error 
 {
     //Called when the ad request has failed.
 }
 
-- (BOOL)ubeAdViewWillPerformClick:(ILMAdView *)adView 
+- (BOOL)ilmAdViewWillPerformClick:(ILMAdView *)adView 
 {
     //This will be called after the view is clicked and before the click action is performed
 
@@ -94,13 +100,13 @@ Using Interface Builder
 ==
 
 You can load the advertisements using only the Interface Builder.
-For that, you must put a UIView on your storyboard/xib file, set it's custom class to ILMAdView and set the required User Defined Runtime Attributes: adTypeKey and the nibName. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
+For that, you must put a UIView on your storyboard/xib file, set its custom class to ILMAdView and set the required User Defined Runtime Attributes: adTypeKey and the nibName. You can also set the loadOnAwake property, which makes the AdView load automatically when it gets on the screen.
 
 ####Important Attributes when Using Interface Builder
 
-	adTypeKey: Key for setting the ad type directly on the Interface Builder
-	loadOnAwake: If true, the view will load itself on the view 'awakeFromNib' method
-	nibName: The name of the .xib file that contains the layout for the Native Ad
+  adTypeKey: Key for setting the ad type directly on the Interface Builder
+  loadOnAwake: If true, the view will load itself on the view 'awakeFromNib' method
+  nibName: The name of the .xib file that contains the layout for the Native Ad
 
 ####AdTypeKeys
 
@@ -108,9 +114,8 @@ Since the AdViewType is an enum, and using numbers to represent each type would 
 
   * ILMAdTypeNativeAdSmall: adTypeKey = **native_small**
   * ILMAdTypeNativeAdLarge: adTypeKey = **native_large**
-  * ILMAdTypeNativeAdCoupon: adTypeKey = **native_coupon**
 
-> Remember to set the UIView size for the expected xib size.
+> Remember to set the UIView size for the expected xib size, or use auto-layout correctly.
 
 ##Example
 
@@ -119,14 +124,12 @@ Since the AdViewType is an enum, and using numbers to represent each type would 
 
 <Links>
 
-[complete_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeAdsCompleteBundle.zip
-[native_small_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeNativeAdSmallBundle.zip
-[native_large_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeNativeAdLargeBundle.zip
-[native_coupon_bundle]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Resources/UbeeNativeAdCouponBundle.zip
+[complete_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/InLocoMediaAdsCompleteBundle.zip
+[native_small_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/InLocoMediaNativeAdLageBundle.zip
+[native_large_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/InLocoMediaNativeAdSmallBundle.zip
 
-[native_small_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_small_guideline.png
-[native_large_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_large_guideline.png
-[native_coupon_guideline]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_coupon_guideline.png
+[native_small_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_small_guideline.png
+[native_large_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_large_guideline.jpeg
 
-[xib_native_ad_with_interface_builder_example]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_with_interface_builder_example.png
-[native_ad_xib_example]: https://s3.amazonaws.com/mobile-api/IOS/1.2/Documentation/native_ad_xib_example.png
+[xib_native_ad_with_interface_builder_example]:https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_interface_build_example.png
+[native_ad_xib_example]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_xib_example.png

@@ -30,7 +30,7 @@ Add the following lines in your AppDelegate file.
 
     UILocalNotification *notification = launchOptions[UIApplicationLaunchOptionsLocalNotificationKey];
     if (notification) {
-        ILMAdvertisement *advertisement = [InLocoMedia didReceivedNotification:notification];
+        ILMAdvertisement *advertisement = [InLocoMedia didReceiveNotification:notification];
         if (advertisement) {
             // The notification was clicked while the app was not running
             [self handleNotificationAdvertisement:advertisement];

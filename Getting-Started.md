@@ -70,16 +70,16 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
 {
     ILMOptions *options = [[ILMOptions alloc] init];
 
-    //Your production key and secret
-    [options setAdsKey:<Your_App_Key>
-             andSecret:<Your_App_Secret>];
-
     //Verbose mode activated, remember to set NO for production
     [options setLogEnabled:YES];
     
-    //Development mode deactivated
-    [options setDevelopmentEnvironment:NO];
-
+    //Development mode activated
+    [options setDevelopmentDevices:@[<your_devices_UUIDs_strings>]];
+    
+    //Your production ads key
+    [options setAdsKey:@"<your_ads_key>"];
+    
+    //Init our framework
     [InLocoMedia initWithOptions:options];
     ...
 }
@@ -88,10 +88,10 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
 Testing
 ===
 ###Development Enviroment
-- The method **setDevelopmentEnvironment:** in the **ILMOptions** includes the development flag in every 
-AdRequest that is made. In this state, only demonstration advertisements will be sent.
+- When method **setDevelopmentDevices:** is set in the **ILMOptions** all devices added  are going to run in development mode. In this state, only demonstration advertisements will be sent.
+Please use this development mode for your test devices.
 ```objective-c
-[options setDevelopmentEnvironment:YES]; //Development mode enabled
+[options setDevelopmentDevices:@[<your_devices_UUIDs_strings>]]; //Development mode enabled
 ```
 > Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
 

@@ -32,6 +32,7 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
+|		[2.0]				|			2.+			  |
 |       [1.2]               |           1.6.+         |
 |       [1.1]               |        1.5.0~1.5.2      |
 
@@ -39,6 +40,7 @@ If you are having trouble, verify if you are using the correct mediation version
 [library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/add_library_files_1.png
 [add_admob_library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_add_library_files_2.png
 
+[2.0]: https://update.when.generate.release
 [1.1]: https://s3.amazonaws.com/mobile-api/IOS/1.5/Release+Files/1.5.0/libInLocoMediaAdMobAdapters-1.1.0.zip
 [1.2]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Adapters/InLocoMediaAdMobAdapters-1.2.0.zip
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Release+Files/1.6.0/InLocoMediaAdMobAdapters-1.2.0.zip

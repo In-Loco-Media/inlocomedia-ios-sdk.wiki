@@ -18,24 +18,24 @@ A InterstitialAd is an advertisement that will fill the screen with it's content
     [ad loadAd];
 }
 
-- (void)ubeInterstitialAdDidReceiveAd:(ILMInterstitialAd *)interstitialAd
+- (void)ilmInterstitialAdDidReceiveAd:(ILMInterstitialAd *)interstitialAd
 {
     //Called when the view has received an advertisement and is ready to be shown
     //You can call the interstitialAd present method here, or save it for any other moment you wish to present it.
     [interstitialAd present];
 }
 
-- (void)ubeInterstitialAd:(ILMInterstitialAd *)adView didFailToReceiveAdWithError:(ILMError *)error
+- (void)ilmInterstitialAd:(ILMInterstitialAd *)adView didFailToReceiveAdWithError:(ILMError *)error
 {
     //Called when the ad request has failed.
 }
 
-- (void)ubeInterstitialAdWillAppear:(ILMInterstitialAd *)interstitialAd
+- (void)ilmInterstitialAdWillAppear:(ILMInterstitialAd *)interstitialAd
 {
     //Called right before the interstitialAd be shown on the screen
 }
 
-- (void)ubeInterstitialAdWillDisappear:(ILMInterstitialAd *)interstitialAd
+- (void)ilmInterstitialAdWillDisappear:(ILMInterstitialAd *)interstitialAd
 {
     //Called right before the interstitialAd be dismissed from the screen
 }
@@ -50,7 +50,7 @@ Aditional Configuration Parameters
 
 ## Usage:
 
-```java 
+```objective-c  
 ILMInterstitialAd interstitialAd = [...];
 
 //Sets the AdView request timeout. This timeout is only for searching if there is Ads Available.

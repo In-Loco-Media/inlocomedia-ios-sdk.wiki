@@ -1,34 +1,27 @@
-AdRequest
-===
-
-When a AdView or a InterstitialAd is being loaded, you can pass an AdRequest to include additional parameters. You can save the AdRequest, and it will be used in all requests your app execute.
-
-To save a new request, all you need to do is follow the lines bellow:
-
-```objective-c
-ILMAdRequest *adRequest = [[ILMAdRequest alloc] init];
-[adRequest saveAsDefaultAdRequest];
-```
-
-And to reset the saved request, just use the piece of code bellow
-```objetive-c
-[ILMAdRequest resetDefaultAdRequest]
-```
-
-
 User Profile
 ---
 
 The API uses the user profile for optimizing the advertisement target. 
 We estimate most of the data but if you wish to set some information, you just need to use the lines bellow to save a new profile for your user.
 
-You can set both the age and the gender for the AdRequest target.
+You can set an age range or birth date, and the gender in the UserProfile, and we will use this data in our AdRequests.
 
 ```objective-c
-ILMAdRequest *adRequest = [[ILMAdRequest alloc] init];
-ILMUserProfile *profile = [[ILMUserProfile alloc] initWithAge:<Age> andGender:<ILMGenderMale | ILMGenderFemale | ILMGenderUndefined>];
-[adRequest setUserProfile:userProfile];
-[adRequest saveAsDefaultAdRequest];
+ILMUserProfile *userProfile = [[ILMUserProfile alloc] initWithMinAge:<MinAge> andMaxAge:<MaxAge> andGender:<ILMGenderMale | ILMGenderFemale | ILMGenderUndefined>];
+[userProfile saveAsDefaultUserProfile];
+```
+>Important: To use the default UserProfile you may want set it on custom requests to load the ad
+```objective-c
+ILMAdRequest *request = [[ILMAdRequest alloc] init];
+...
+request.userProfile = [ILMUserProfile defaultsUserProfile];
+[adView loadAdWithRequest:request];
+[adView loadAdWithRequest:request];
+```
+> Or:
+```objective-c
+[adView loadAd];
+
 ```
 
 
