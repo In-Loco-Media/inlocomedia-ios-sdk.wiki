@@ -115,12 +115,12 @@ Verbose Mode
 - If enabled, all SDK log messages will be written in the Console.
 - By default, the verbose mode is disabled.
 
-> You can now go back to the [main page] (https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
+> You can now go back to the [main page] (https://github.com/In-Loco-Media/inlocomedia-ios-sdk/wiki) and check our advertisement types
 
 
 <Links> 
-[framework]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Release+Files/1.6.1/UbeeAPI-1.6.1.zip
-[example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
+    
+[framework]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0.0/InLocoMediaAPI-2.0.0.zip
 [create_app]: https://accounts.inlocomedia.com/publishers/applications/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/mac/qa/qa1490/Art/qa1490_other_linker_flags_xcode_5.png "Linking Framework Example"
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas

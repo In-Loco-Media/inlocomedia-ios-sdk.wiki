@@ -24,7 +24,6 @@ request.userProfile = [ILMUserProfile defaultsUserProfile];
 
 ```
 
-
 ##Location
 
 The API uses the user location for optimizing the advertisement target.

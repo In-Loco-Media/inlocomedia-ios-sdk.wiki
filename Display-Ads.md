@@ -59,15 +59,15 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
     [self.view addSubview:adView];
 }
 
-- (void)ubeAdViewDidReceiveAd:(ILMAdView *)adView 
+- (void)ilmAdViewDidReceiveAd:(ILMAdView *)adView 
 {
     //Called when the view has received an advertisement and will load the image
 }
-- (void)ubeAdView:(ILMAdView *)adView didFailToReceiveAdWithError:(ILMError *)error 
+- (void)ilmAdView:(ILMAdView *)adView didFailToReceiveAdWithError:(ILMError *)error 
 {
     //Called when the ad request has failed.
 }
-- (BOOL)ubeAdViewWillPerformClick:(ILMAdView *)adView 
+- (BOOL)ilmAdViewWillPerformClick:(ILMAdView *)adView 
 {
     //This will be called after the view is clicked and before the click action is performed
 
@@ -119,7 +119,7 @@ Aditional Configuration Parameters
 
 ## Usage:
 
-```java 
+```objective-c  
 ILMAdView adView = [...];
 
 //Sets the AdView request timeout. This timeout is only for searching if there is Ads Available.
