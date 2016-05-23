@@ -24,7 +24,7 @@ Frameworks:
 
 2a. Using CocoaPods
 ---
-> CocoaPods manages library dependencies for your Xcode projects and is the recommended approach for deploying the InLocoMedia Android SDK. If you do not know about it, check the [installation guide][cocoapods].
+> CocoaPods manages library dependencies for your Xcode projects and is the recommended approach for deploying the InLocoMedia iOS SDK. If you do not know about it, check the [installation guide][cocoapods].
 
 ```cocoapods
 source 'https://github.com/CocoaPods/Specs.git'
