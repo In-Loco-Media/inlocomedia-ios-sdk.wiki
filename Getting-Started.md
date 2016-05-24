@@ -60,7 +60,7 @@ Some of our Ads needs CoreLocation for targeting. Since IOS 8 update, it's neces
 
 4. Initializating
 ===
-You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [application_list].
+You will need to use your application id (app_id) that you received when you created your application [**here**] [application_list].
 Just add the line below in the **application:didFinishLaunchingWithOptions:** method of the **AppDelegate**.
 
 ```objective-c

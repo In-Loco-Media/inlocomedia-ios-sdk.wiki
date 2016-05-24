@@ -1,6 +1,6 @@
 A Notification Ad is a common system notification, the difference is that it is displayed when the user is near a Point Of Interest, even if the application is not running at the time.
 
-> Important: The SDK creates notification that are displayed when the user approaches points of interest registered in the publisher's account. We offer a default behavior to deal with recieved notifications, in which we simply open the url associated with the ad. Keep in mind that in case the app is foreground our default method will interrupt your user expirience and immediatly open the url, which we do not recommend. We strongly suggest that the notification click action should be implemented by the publisher as described in the code below.
+> Important: The SDK creates notification that are displayed when the user approaches points of interest registered in the publisher's account. We offer a default behavior to deal with recieved notifications, in which we simply open the url associated with the ad. Keep in mind that if the app is in foreground our default method will interrupt your user expirience and immediatly open the url, which we do not recommend. We strongly suggest that the notification click action should be implemented by the publisher as described in the code below.
 
 ##Usage
 

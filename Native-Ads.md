@@ -124,9 +124,9 @@ Since the AdViewType is an enum, and using numbers to represent each type would 
 
 <Links>
 
-[complete_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/InLocoMediaAdsCompleteBundle.zip
-[native_small_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/InLocoMediaNativeAdLageBundle.zip
-[native_large_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/InLocoMediaNativeAdSmallBundle.zip
+[complete_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Resources/InLocoMediaAdsCompleteBundle.zip
+[native_small_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Resources/InLocoMediaNativeAdLageBundle.zip
+[native_large_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Resources/InLocoMediaNativeAdSmallBundle.zip
 
 [native_small_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_small_guideline.png
 [native_large_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_large_guideline.jpeg
