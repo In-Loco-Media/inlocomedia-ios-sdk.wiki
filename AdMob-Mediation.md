@@ -29,13 +29,13 @@ The integration is simple:
 6. Click **+ Custom event**.
 7. Fill the fields with the following attributes:
 8. For Banner:
-   - Class Name: **UBEGADBannerAdapter** 
+   - Class Name: **ILMGADBannerAdapter** 
    - Label: **InLocoMedia**
 
    ![add_custom_event_ios]
 
 9. For Interstitial IOS:
-   - Class Name: **UBEGADInterstitialAdapter** 
+   - Class Name: **ILMGADInterstitialAdapter** 
    - Label: **InLocoMedia**
 
    ![add_interstitial_custom_event_ios]
@@ -48,7 +48,7 @@ Supported Formats.
 
 > **Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner**
 
-> If you have the following error: **Custom Event class UBEGADInterstitialAdapter does not conform to the GADCustomEventBanner protocol**, verify if you placed the correct UBEGADBannerAdapter as a Banner and UBEGADInterstitialAdapter as a Interstitial
+> If you have the following error: **Custom Event class ILMGADInterstitialAdapter does not conform to the GADCustomEventBanner protocol**, verify if you placed the correct ILMGADBannerAdapter as a Banner and ILMGADInterstitialAdapter as a Interstitial
 
 > Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner. 
 
@@ -72,9 +72,11 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
+|		[2.0]				|			2.+			  |
 |       [1.2]               |           1.6.+         |
 |       [1.1]               |        1.5.0~1.5.2      |
 
+[2.0]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0.0/InLocoMediaAdMobAdapters-2.0.0.zip
 [1.1]: https://s3.amazonaws.com/mobile-api/IOS/1.5/Release+Files/1.5.0/libInLocoMediaAdMobAdapters-1.1.0.zip
 [1.2]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Adapters/InLocoMediaAdMobAdapters-1.2.0.zip
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Release+Files/1.6.0/InLocoMediaAdMobAdapters-1.2.0.zip

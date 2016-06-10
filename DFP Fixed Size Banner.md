@@ -64,7 +64,7 @@ In the *New line item* page, insert the following attributes and *Save*:
     * Ad Network:   
         * Select network: **Custom Event** 
         * Label: **InLocoMedia**
-        * Class name: **UBEGADBannerAdapter**
+        * Class name: **ILMGADBannerAdapter**
 
     ![add_creative3]
 

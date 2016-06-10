@@ -4,38 +4,38 @@ A InterstitialAd is an advertisement that will fill the screen with it's content
 ### Quick usage:
 
 ```objective-c 
-#import <UbeeAPI/Ubee.h>
+#import <InLocoMediaAPI/InLocoMedia.h>
 
-@interface ViewController () <UBEInterstitialAdDelegate> 
+@interface ViewController () <ILMInterstitialAdDelegate> 
 @end
 
 @implementation ViewController
 
 - (void)viewDidLoad
 {
-    UBEInterstitialAd *ad = [[UBEInterstitialAd alloc] init];
+    ILMInterstitialAd *ad = [[ILMInterstitialAd alloc] init];
     [ad setDelegate:self];
     [ad loadAd];
 }
 
-- (void)ubeInterstitialAdDidReceiveAd:(UBEInterstitialAd *)interstitialAd
+- (void)ilmInterstitialAdDidReceiveAd:(ILMInterstitialAd *)interstitialAd
 {
     //Called when the view has received an advertisement and is ready to be shown
     //You can call the interstitialAd present method here, or save it for any other moment you wish to present it.
     [interstitialAd present];
 }
 
-- (void)ubeInterstitialAd:(UBEInterstitialAd *)adView didFailToReceiveAdWithError:(UBEError *)error
+- (void)ilmInterstitialAd:(ILMInterstitialAd *)adView didFailToReceiveAdWithError:(ILMError *)error
 {
     //Called when the ad request has failed.
 }
 
-- (void)ubeInterstitialAdWillAppear:(UBEInterstitialAd *)interstitialAd
+- (void)ilmInterstitialAdWillAppear:(ILMInterstitialAd *)interstitialAd
 {
     //Called right before the interstitialAd be shown on the screen
 }
 
-- (void)ubeInterstitialAdWillDisappear:(UBEInterstitialAd *)interstitialAd
+- (void)ilmInterstitialAdWillDisappear:(ILMInterstitialAd *)interstitialAd
 {
     //Called right before the interstitialAd be dismissed from the screen
 }
@@ -50,11 +50,11 @@ Aditional Configuration Parameters
 
 ## Usage:
 
-```java 
-UBEInterstitialAd interstitialAd = [...];
+```objective-c  
+ILMInterstitialAd interstitialAd = [...];
 
 //Sets the AdView request timeout. This timeout is only for searching if there is Ads Available.
-[interstitialAd setRefreshInterval:kUBEAdRequestTimeout] //Default 15 seconds.
+[interstitialAd setRefreshInterval:kILMAdRequestTimeout] //Default 15 seconds.
 
 [...]
 ```
@@ -62,4 +62,4 @@ UBEInterstitialAd interstitialAd = [...];
 
 > Warning: You can't call neither *presentFromViewController:* nor *loadAd* twice. 
  
-> After beeing shown, the same interstitial can't be presented again. You must create another *UBEInterstitialAd* object.
+> After beeing shown, the same interstitial can't be presented again. You must create another *ILMInterstitialAd* object.

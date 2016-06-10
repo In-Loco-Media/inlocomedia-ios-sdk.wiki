@@ -1,6 +1,5 @@
 ## InLocoMedia Ads
-Currently delivers context based advertisement, accordingly with the user current position. 
-Check our [website](http://ads.ubee.in)
+In Loco Media is the biggest mobile ad network in Latin America and leader in indoor location technology. We deliver premium contextual ads and Mobile Marketing Automation services.  To learn more check our [website](http://ads.ubee.in)
 
 ## Ad Mediation
 Do you use one of these platforms?

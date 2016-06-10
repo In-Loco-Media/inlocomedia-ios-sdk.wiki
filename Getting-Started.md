@@ -24,7 +24,7 @@ Frameworks:
 
 2a. Using CocoaPods
 ---
-> CocoaPods manages library dependencies for your Xcode projects and is the recommended approach for deploying the InLocoMedia Android SDK. If you do not know about it, check the [installation guide][cocoapods].
+> CocoaPods manages library dependencies for your Xcode projects and is the recommended approach for deploying the InLocoMedia iOS SDK. If you do not know about it, check the [installation guide][cocoapods].
 
 ```cocoapods
 source 'https://github.com/CocoaPods/Specs.git'
@@ -60,27 +60,27 @@ Some of our Ads needs CoreLocation for targeting. Since IOS 8 update, it's neces
 
 4. Initializating
 ===
-You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [application_list].
+You will need to use your application id (app_id) that you received when you created your application [**here**] [application_list].
 Just add the line below in the **application:didFinishLaunchingWithOptions:** method of the **AppDelegate**.
 
 ```objective-c
-#import <UbeeAPI/Ubee.h>
+#import <InLocoMediaAPI/InLocoMedia.h>
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    UBEOptions *options = [[UBEOptions alloc] init];
-
-    //Your production key and secret
-    [options setAdsKey:<Your_App_Key>
-             andSecret:<Your_App_Secret>];
+    ILMOptions *options = [[ILMOptions alloc] init];
 
     //Verbose mode activated, remember to set NO for production
     [options setLogEnabled:YES];
     
-    //Development mode deactivated
-    [options setDevelopmentEnvironment:NO];
-
-    [Ubee initWithOptions:options];
+    //Development mode activated
+    [options setDevelopmentDevices:@[<your_devices_UUIDs_strings>]];
+    
+    //Your production ads key
+    [options setAdsKey:@"<your_ads_key>"];
+    
+    //Init our framework
+    [InLocoMedia initWithOptions:options];
     ...
 }
 ```
@@ -88,10 +88,10 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
 Testing
 ===
 ###Development Enviroment
-- The method **setDevelopmentEnvironment:** in the **UBEOptions** includes the development flag in every 
-AdRequest that is made. In this state, only demonstration advertisements will be sent.
+- When method **setDevelopmentDevices:** is set in the **ILMOptions** all devices added  are going to run in development mode. In this state, only demonstration advertisements will be sent.
+Please use this development mode for your test devices.
 ```objective-c
-[options setDevelopmentEnvironment:YES]; //Development mode enabled
+[options setDevelopmentDevices:@[<your_devices_UUIDs_strings>]]; //Development mode enabled
 ```
 > Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
 
@@ -111,16 +111,16 @@ Samples
 
 Verbose Mode
 ===
-- You can enable the verbose mode by the **setLogEnabled:** method in the **UBEOptions**.
+- You can enable the verbose mode by the **setLogEnabled:** method in the **ILMOptions**.
 - If enabled, all SDK log messages will be written in the Console.
 - By default, the verbose mode is disabled.
 
-> You can now go back to the [main page] (https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
+> You can now go back to the [main page] (https://github.com/In-Loco-Media/inlocomedia-ios-sdk/wiki) and check our advertisement types
 
 
 <Links> 
-[framework]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Release+Files/1.6.1/UbeeAPI-1.6.1.zip
-[example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
+    
+[framework]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0.0/InLocoMediaAPI-2.0.0.zip
 [create_app]: https://accounts.inlocomedia.com/publishers/applications/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/mac/qa/qa1490/Art/qa1490_other_linker_flags_xcode_5.png "Linking Framework Example"
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
