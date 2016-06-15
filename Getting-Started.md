@@ -120,7 +120,7 @@ Verbose Mode
 
 <Links> 
     
-[framework]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0.0/InLocoMediaAPI-2.0.0.zip
+[framework]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0/2.0.0/InLocoMediaAPI-2.0.0.zip
 [create_app]: https://accounts.inlocomedia.com/publishers/applications/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/mac/qa/qa1490/Art/qa1490_other_linker_flags_xcode_5.png "Linking Framework Example"
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
