@@ -77,7 +77,7 @@ Just add the line below in the **application:didFinishLaunchingWithOptions:** me
     [options setDevelopmentDevices:@[<your_devices_UUIDs_strings>]];
     
     //Your production ads key
-    [options setAdsKey:@"<your_ads_key>"];
+    [options setAdsKey:@"<your_app_id>"];
     
     //Init our framework
     [InLocoMedia initWithOptions:options];
