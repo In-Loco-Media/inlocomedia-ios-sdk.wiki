@@ -86,6 +86,6 @@ If you are having trouble, verify if you are using the correct mediation version
 [add_custom_event_ios]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/admob_mediation_add_banner_custom_event.png
 [add_interstitial_custom_event_ios]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/admob_mediation_add_interstitial_custom_event.png
 [library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/add_library_files_1.png
-[add_admob_library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/admob_add_library_files_2.png
+[add_admob_library_files]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/admob_add_library_files_2.png
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
 
