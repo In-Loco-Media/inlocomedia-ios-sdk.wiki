@@ -31,12 +31,16 @@ The integration is simple:
 8. For Banner:
    - Class Name: **ILMGADBannerAdapter** 
    - Label: **InLocoMedia**
+   - Parameter: ```{"ad_unit_id": "<your_banner_ad_unit>" } ```
+   - Add your ad unit is opcional. Be careful to use the right format when adding the ad unit, you should use json style as described on the picture 
+
 
    ![add_custom_event_ios]
 
 9. For Interstitial IOS:
    - Class Name: **ILMGADInterstitialAdapter** 
    - Label: **InLocoMedia**
+   - Parameter: ```{"ad_unit_id": "<your_interstitial_ad_unit>" } ```
 
    ![add_interstitial_custom_event_ios]
 
@@ -53,7 +57,6 @@ Supported Formats.
 > Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner. 
 
 > Ask us the current eCPM here: monetization@inlocomedia.com. 
-
 
 Supported Formats
 ===
