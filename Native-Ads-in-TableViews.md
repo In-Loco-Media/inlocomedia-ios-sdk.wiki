@@ -37,7 +37,7 @@ You can implement your UITableView delegates as usual and link it with our table
 ...
 
 ```
-Now the ad manager will place ads in your table view according with the adUnit passed in the adRequest.
+Now the ad manager will place ads in your table view according with the adUnit used in the adRequest.
 You can use your table view as you wish. 
 
 **OBS:For correct usage do not set the tableView delegate or dataSource after the 'linkTableView:withDelegate:andDataSource:' call.**
