@@ -48,7 +48,34 @@ The Native Ad List parameters can be set in Ad Unit page, in In Loco Media's das
 - Ads count limit: Maximum number of ads that can be loaded on the table.
 - Exhibition type: Immediate (Ads will be displayed in their positions regardless of being visible or not) or After Scroll (only display ads after movements on the table view).
 
-[native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_unit_config_list.png
+Additional Configuration Parameters
+---
+- **Display mode**: Set the display mode of a NativeAdAdapter. The possible values are *IMMEDIATELY* and *AFTER_SCROLLING*.
+    - *IMMEDIATELY*: When an ad is loaded, it is put in a current visible position of the list.
+    - *AFTER_SCROLLING*: When the ad is loaded, it is put out of the current portion visible of the list, so the ad will appear only after the user scrolling. 
+        
+        > The mode *AFTER_SCROLLING* don't cause that unpleasant abrupt changes in the list when the ads are loaded. 
+ 
+    > Default Value: IMMEDIATELY
+
+- **Interval between ads**: Set the amount of original items that will be showed between each native ad.
+
+    > Default Value: 5
+
+- **Ad initial position**: Set the position of the first native ad.
+
+    > Default Value: 'The same value as the interval between items'
+
+- **Ad limits**: Set the limit of native ads loaded in that adapter.
+
+    > Default Value: 'No Limit'
+
+<br>
+ 
+The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashboard.
+![native_ad_config_list]
+
+[native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/native_ad_unit_config_list.png
 
 [new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
