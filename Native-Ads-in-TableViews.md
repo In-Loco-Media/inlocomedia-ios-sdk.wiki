@@ -42,14 +42,11 @@ You can use your table view as you wish.
 
 **OBS:For correct usage do not set the tableView delegate or dataSource after the 'linkTableView:withDelegate:andDataSource:' call.**
 
-The Native Ad List parameters can be set in Ad Unit page, in In Loco Media's dashboard. There, you can set the following parameters:
-- Initial Ad Position: Position of the first Ad.
-- Ad interval: Number of rows between ads. 
-- Ads count limit: Maximum number of ads that can be loaded on the table.
-- Exhibition type: Immediate (Ads will be displayed in their positions regardless of being visible or not) or After Scroll (only display ads after movements on the table view).
-
 Additional Configuration Parameters
 ---
+
+The Native Ad List parameters can be set in Ad Unit page, in In Loco Media's dashboard. There, you can set the following parameters:
+
 - **Display mode**: Set the display mode of a NativeAdAdapter. The possible values are *IMMEDIATELY* and *AFTER_SCROLLING*.
     - *IMMEDIATELY*: When an ad is loaded, it is put in a current visible position of the list.
     - *AFTER_SCROLLING*: When the ad is loaded, it is put out of the current portion visible of the list, so the ad will appear only after the user scrolling. 
