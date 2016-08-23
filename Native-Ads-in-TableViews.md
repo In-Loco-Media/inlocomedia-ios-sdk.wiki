@@ -1,4 +1,59 @@
-To use Native ads with in your lists you can  create a **ILMNativeAdTableViewManager** and link with your UITableView object, and will will deal with all ad placement, and management.
+## Native Ads
+Native ads are advertisements that allow you to customize them according to the look and feel of your application.
+
+> After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
+
+In general, native ads have a combination of the following elements:
+
+* **Title** (UILabel class)
+* **Description** (UILabel class)
+* **Highlight text** (UILabel class)
+* **Icon** (ILMWebImageView class)
+* **Content image** (ILMWebImageView class)
+* **Button** (UIButton class)
+
+There are 2 predefined types of Native Ad: Small, Large.
+
+  * **ILMAdTypeNativeAdSmall**
+  * **ILMAdTypeNativeAdLarge**
+    
+Each type disposes the elements in a different way.
+The default xib (the one used on AdSamples) file contains the necessary data for the view to be shown. You are free to rearrange the elements position, change color, text, or any visual attribute that you like. A valid xib will have at least the **Title** and one of the **Images** (Content or Icon).
+
+> **You should not change any element view class.**
+
+## Complete Ads Bundle
+####[Download here] [complete_bundle]
+You need to download the bundle to get the images and xib if you want to use our samples native ads. You can **[download][complete_bundle]** the complete bundle for all native ad types, or each of them individually (in the links below). The bundle contains the xib file for each ad style and some images as the default styles.
+
+## Native Small Bundle
+####[Download here] [native_small_bundle]
+![native_small_guideline]
+
+## Native Large Bundle
+####[Download here] [native_large_bundle]
+![native_large_guideline]
+
+##Usage on Lists
+
+To use Native ads with in your lists you need first to create the layout of the native cell to want to exhibit.In order to do this, create a xib and add a UITableViewCell:
+
+![createXib]
+
+Then, you must change the custom class to ILMNativeAdCell:
+
+![customCell]
+
+After that, you should add an UIView inside and change its custom class to ILMNativeAdView as described at our [Native Ad Documentation][native_ads_doc]:
+
+![nativeViewInsideCell]
+
+Now you need to link the Native view with the Native Cell outlet:
+
+![linkTheOutlet]
+
+You can now finish your custom layout for your native ad and progress to your code. In your ViewController you 
+should instantiate a **ILMNativeAdTableViewManager** and link with your UITableView object, and we will deal with all ad placement, and management.
 You can implement your UITableView delegates as usual and link it with our tableViewManager.
 
 ```objective-c
@@ -7,7 +62,7 @@ You can implement your UITableView delegates as usual and link it with our table
 @property (weak, nonatomic) IBOutlet UITableView *tableView;
 @property ILMNativeAdTableViewManager *adPlacer; //Our Native ad placer on tableViews
 @property NSInteger height; //height for native ad rows on the tableView 
-@property NSString *nativeNib; // name of the nib with the ILMNativeAdView layout
+@property NSString *nativeNib; // name of the nib with the ILMNativeAdCell layout
 
 @end
 
@@ -74,5 +129,11 @@ The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashb
 
 [native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/native_ad_unit_config_list.png
 
+[createXib]:https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/CreateEmptyXib.png
+[linkTheOutlet]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/LinkTheOutlet.png
+[nativeViewInsideCell]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/NativeViewInsideIt.png
+[customCell]:https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/CustomTableViewCell.png
+
+[native_ads_doc]: https://github.com/In-Loco-Media/inlocomedia-ios-sdk/wiki/Native-Ads
 [new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
