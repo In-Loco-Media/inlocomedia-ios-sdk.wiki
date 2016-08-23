@@ -22,18 +22,6 @@ The default xib (the one used on AdSamples) file contains the necessary data for
 
 > **You should not change any element view class.**
 
-## Complete Ads Bundle
-####[Download here] [complete_bundle]
-You need to download the bundle to get the images and xib if you want to use our samples native ads. You can **[download][complete_bundle]** the complete bundle for all native ad types, or each of them individually (in the links below). The bundle contains the xib file for each ad style and some images as the default styles.
-
-## Native Small Bundle
-####[Download here] [native_small_bundle]
-![native_small_guideline]
-
-## Native Large Bundle
-####[Download here] [native_large_bundle]
-![native_large_guideline]
-
 ##Usage on Lists
 
 To use Native ads with in your lists you need first to create the layout of the native cell to want to exhibit.In order to do this, create a xib and add a UITableViewCell:
@@ -123,9 +111,20 @@ The Native Ad List parameters can be set in Ad Unit page, in In Loco Media's das
     > Default Value: 'No Limit'
 
 <br>
- 
 The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashboard.
 ![native_ad_config_list]
+
+## Complete Ads Bundle
+####[Download here] [complete_bundle]
+You need to download the bundle to get the images and xib if you want to use our samples native ads. You can **[download][complete_bundle]** the complete bundle for all native ad types, or each of them individually (in the links below). The bundle contains the xib file for each ad style and some images as the default styles.
+
+## Native Small Bundle
+####[Download here] [native_small_bundle]
+![native_small_guideline]
+
+## Native Large Bundle
+####[Download here] [native_large_bundle]
+![native_large_guideline]
 
 [native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/native_ad_unit_config_list.png
 
