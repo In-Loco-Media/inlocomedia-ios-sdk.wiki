@@ -137,3 +137,10 @@ The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashb
 [native_ads_doc]: https://github.com/In-Loco-Media/inlocomedia-ios-sdk/wiki/Native-Ads
 [new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
+
+[complete_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Resources/InLocoMediaAdsCompleteBundle.zip
+[native_small_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Resources/InLocoMediaNativeAdLageBundle.zip
+[native_large_bundle]: https://s3.amazonaws.com/mobile-api/IOS/v2/Resources/InLocoMediaNativeAdSmallBundle.zip
+
+[native_small_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_small_guideline.png
+[native_large_guideline]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/native_ad_large_guideline.jpeg
