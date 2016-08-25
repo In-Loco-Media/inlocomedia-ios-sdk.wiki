@@ -75,11 +75,11 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|	[2.0.1] 	    |   	2.+	      |
+|	[2.0.2] 	    |   	2.+	      |
 |       [1.2]               |           1.6.+         |
 |       [1.1]               |        1.5.0~1.5.2      |
 
-[2.0.1]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0/2.0.0/InLocoMediaAdMobAdapters-2.0.1.zip
+[2.0.2]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0/2.0.2/InLocoMediaAdMobAdapters-2.0.2.zip
 [1.1]: https://s3.amazonaws.com/mobile-api/IOS/1.5/Release+Files/1.5.0/libInLocoMediaAdMobAdapters-1.1.0.zip
 [1.2]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Adapters/InLocoMediaAdMobAdapters-1.2.0.zip
 [inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0/2.0.0/InLocoMediaAdMobAdapters-2.0.0.zip
