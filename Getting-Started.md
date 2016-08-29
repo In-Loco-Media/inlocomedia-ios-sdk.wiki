@@ -103,6 +103,7 @@ Once you've completed the above steps, you can start displaying ads in your appl
 1. **[[Display Ads|Display-Ads]]**
 2. **[[Interstitial Ads|Interstitial-Ads]]**
 3. **[[Native Ads|Native-Ads]]**
+3. **[[Native Ads in TableViews|Native-Ads-in-TableViews]]**
 4. **[[Notification Ads|Notification-Ads]]**
 
 Samples
