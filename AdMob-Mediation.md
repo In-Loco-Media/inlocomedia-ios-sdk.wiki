@@ -1,13 +1,27 @@
-Integration to AdMob
-===
-Follow the next instructions to integrate the InLocoMedia to AdMob Mediation in your project:
+#1. Integration to AdMob
 
-1. Integration
----
+In order to integrate the InLocoMedia SDK to AdMob Mediation in your project you can either use CocoaPods or add the static libraries and header manually as follows:
+
+##1a. CocoaPods
+ 
+> CocoaPods manages library dependencies for your Xcode projects and is the recommended approach for deploying the InLocoMedia iOS SDK. If you do not know about it, check the [installation guide][cocoapods].
+
+```cocoapods
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '7.0'
+
+pod 'InLocoMedia-iOS-AdMob-Mediation','~> 2.1.1'
+
+```
+OBS: This method automatically include our SDK as dependency to your project.
+
+##1b. Manually
+###1b.1. Integration
+
 Follow the 4 steps in the [Getting Started] (Getting-Started) to integrate the InLocoMedia SDK to your application.
 
-2. Integrate InLocoMedia Adapters
----
+##1b.2. Integrate InLocoMedia Adapters
+
 The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMedia for the main Ad Mediation Platforms. 
 
 The integration is simple:
@@ -19,8 +33,8 @@ The integration is simple:
 ![library_files]
 ![add_admob_library_files]
 
-3. Add an AdMob Custom Event
----
+#2. Add an AdMob Custom Event
+
 1. **Sign in** to your [AdMob][admob] account.
 2. Click the **Monetize** tab.
 3. Under **All apps** on the left-hand side, select the app you want to update.
@@ -75,17 +89,19 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|	[2.0.2] 	    |   	2.+	      |
+|       [2.1.1]             |           2.+	      	  |
+|		[2.0.2]		 	    |   		2.+	   		  |
 |       [1.2]               |           1.6.+         |
 |       [1.1]               |        1.5.0~1.5.2      |
 
+[2.1.1]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.1/2.1.1/InLocoMediaAdMobAdapters-2.1.1.zip
 [2.0.2]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0/2.0.2/InLocoMediaAdMobAdapters-2.0.2.zip
 [1.1]: https://s3.amazonaws.com/mobile-api/IOS/1.5/Release+Files/1.5.0/libInLocoMediaAdMobAdapters-1.1.0.zip
 [1.2]: https://s3.amazonaws.com/mobile-api/IOS/1.6/Adapters/InLocoMediaAdMobAdapters-1.2.0.zip
-[inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.0/2.0.2/InLocoMediaAdMobAdapters-2.0.2.zip
+[inlocomedia-adapters]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.1/2.1.1/InLocoMediaAdMobAdapters-2.1.1.zip
 [add_custom_event_ios]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/admob_mediation_add_banner_custom_event.png
 [add_interstitial_custom_event_ios]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/admob_mediation_add_interstitial_custom_event.png
 [library_files]: https://s3.amazonaws.com/mobile-api/IOS/1.4/Documentation/add_library_files_1.png
 [add_admob_library_files]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/admob_add_library_files_2.png
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
-
+[cocoapods]: http://guides.cocoapods.org/using/getting-started.html
