@@ -48,6 +48,8 @@ pod 'InLocoMedia-Ads-SDK', '~> 2.2.1'
  - Select the *Build Settings* tab and find the "*Other Linker Flags*" build setting.
  - Add the flag -ObjC to this build setting’s value if it is not already present.
 ![linking framework] [link_framework_tutorial_image]
+ - Set the "*Enable Bitcode*" build setting to *NO*
+![enable_bitcode]
 
 3. Enabling Location on your APP
 ===
@@ -124,6 +126,7 @@ Verbose Mode
 [framework]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.2/2.2.1/InLocoMediaAPI-2.2.1.zip
 [create_app]: https://accounts.inlocomedia.com/publishers/applications/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/mac/qa/qa1490/Art/qa1490_other_linker_flags_xcode_5.png "Linking Framework Example"
+[enable_bitcode]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/Enable+Bitcode.png
 [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
 [CoreLocationDocumentation]: https://developer.apple.com/library/ios/documentation/CoreLocation/Reference/CLLocationManager_Class/index.html#//apple_ref/occ/instm/CLLocationManager/requestWhenInUseAuthorization
 [cocoapods]: http://guides.cocoapods.org/using/getting-started.html
