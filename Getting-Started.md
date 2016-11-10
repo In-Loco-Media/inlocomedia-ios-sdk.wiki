@@ -1,7 +1,7 @@
 Requirements:
 ===
 * Xcode 5.1 or higher
-* Deployment target of 7.0 or higher
+* Deployment target of 8.0 or higher
 
 Frameworks:
 ---
