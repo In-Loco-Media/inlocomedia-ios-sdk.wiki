@@ -30,7 +30,7 @@ Frameworks:
 source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '7.0'
 
-pod 'InLocoMedia-Ads-SDK', '~> 2.3.1'
+pod 'InLocoMedia-Ads-SDK', '~> 2.3.3'
 ```
 
 2b. Using the SDK download
@@ -123,7 +123,7 @@ Verbose Mode
 
 <Links> 
     
-[framework]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.2/2.2.1/InLocoMediaAPI-2.2.1.zip
+[framework]: https://s3.amazonaws.com/mobile-api/IOS/v2/Release+Files/2.3/2.3.3/InLocoMediaAPI-2.3.3.zip
 [create_app]: https://accounts.inlocomedia.com/publishers/applications/new
 [link_framework_tutorial_image]: https://developer.apple.com/library/mac/qa/qa1490/Art/qa1490_other_linker_flags_xcode_5.png "Linking Framework Example"
 [enable_bitcode]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/Enable+Bitcode.png
