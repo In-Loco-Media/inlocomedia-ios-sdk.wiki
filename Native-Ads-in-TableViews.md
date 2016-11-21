@@ -83,6 +83,14 @@ You can implement your UITableView delegates as usual and link it with our table
 Now the ad manager will place ads in your table view according with the adUnit used in the adRequest.
 You can use your table view as you wish. 
 
+>In case you want consult values in the tableView be aware that our ads are placed inside the table view. To correctly recover the indexPath related to your data you can use two methods of the ILMNativeAdTableViewManager:
+```objective-c
+(BOOL)isAdPosition:(NSInteger)position;
+(NSIndexPath *)adjustedPosition:(NSIndexPath *)index;
+``` 
+The two methods above should only be used if you are accessing the tableView positions through the tableView object, all delegates calls have the values already adjusted to make the integration easier.
+Use isAdPosition to check if a row for given an indexPath is an ad position. Given an indexPath of the tableView the method adjustedPosition: returns the indexPath related to your data as if there were no ads in the table.
+
 **OBS:For correct usage do not set the tableView delegate or dataSource after the 'linkTableView:withDelegate:andDataSource:' call.**
 
 Additional Configuration Parameters
