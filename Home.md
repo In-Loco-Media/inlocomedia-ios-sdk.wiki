@@ -1,27 +1,17 @@
-## InLocoMedia Ads
-In Loco Media is the biggest mobile ad network in Latin America and leader in indoor location technology. We deliver premium contextual ads and Mobile Marketing Automation services.  To learn more check our [website](http://ads.ubee.in)
+![Alt logoImage][logo]
 
-## Ad Mediation
-Do you use one of these platforms?
 
-|           AdMob           |           DFP         |
-|---------------------------|-----------------------|
-|[![AdMob]](AdMob-Mediation)|[![DFP]](DFP-Mediation)|
 
-## Getting Started
-* **[[Getting Started|Getting-Started]]**
 
-### Available advertisements types:
-* **[[Display Ads|Display-Ads]]**: Image only advertisement in different sizes
-* **[[Native Ads|Native-Ads]]**: Custom advertisements, with multiple content that can be customized to the look and feel of your app
-* **[[Interstitial Ads|Interstitial-Ads]]**: Advertisement that fills the screen, appearing on top of the current content and allows the user to close it.
-* **[[Notification Ads|Notification-Ads]]**: Notification ad that will be triggered when the user enter the targeted area
+iOS SDK
+---
 
-### Targeting
-We utilize some features when choosing which advertisement to send. In this section you can manipulate the target. Currently configurable features:
 
-- **[[Location|Targeting#location]]**
-- **[[User Profile|Targeting#user-profile]]**
+In Loco Media’s innovative indoor location technology is able to deliver premium ads to contextualized audiences and also offer excellent mobile marketing automation services. With no use of beacons, our SDK is easy to install, the technology is simple to use and we are the most profitable platform to monetize with in Latin America. If you want to learn more about our company, check out our website.
 
-[AdMob]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/admob_logo.png
-[DFP]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp_logo.jpg
+
+
+
+Our documentation has moved. You can find the new documentation here: 
+* [**Documentation**](http://docs.inlocomedia.com/docs/ios)
+[logo]: https://s3.amazonaws.com/ubee-ads-static/documentation/publisher/CallToDocs_Call+to+docs+PT+copy.png
